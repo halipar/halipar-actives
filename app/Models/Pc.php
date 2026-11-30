@@ -13,7 +13,7 @@ class Pc extends Model
 
     protected $fillable = [
         'admin_server',
-        'group_id',
+        'group',
         'device_name',
         'inventory_status',
         'motherboard',
@@ -28,14 +28,8 @@ class Pc extends Model
         'optical_drive',
         'monitor',
         'ip_address',
-        'ipv6_address',
+        
     ];
 
-    /**
-     * Relacionamento com a model Group.
-     */
-    public function group()
-    {
-        return $this->belongsTo(Group::class);
-    }
+    
 }

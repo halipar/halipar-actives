@@ -27,13 +27,13 @@
                         @foreach ($pcs as $pc)
                             <tr>
                                 <th scope="row">{{ $pc->ip_address }}</th>
-                                <td>{{ $pc->group->name }}GB</td>
+                                <td>{{ $pc->group }}GB</td>
                                 <td>{{ $pc->total_gb }}GB</td>
                                 <td>{{ $pc->available_gb }}</td>
 
                                 <td><button type="button" class="btn btn-primary" data-bs-toggle="modal"
                                         data-bs-target=".sys-modal" data-admin-server="{{ $pc->admin_server }}"
-                                        data-group="{{ $pc->group->name }}" data-device-name="{{ $pc->device_name }}"
+                                        data-group="{{ $pc->group }}" data-device-name="{{ $pc->device_name }}"
                                         data-inventory-status="{{ $pc->inventory_status }}"
                                         data-motherboard="{{ $pc->motherboard }}" data-cpu="{{ $pc->cpu }}"
                                         data-memory-mb="{{ $pc->memory_mb }}"

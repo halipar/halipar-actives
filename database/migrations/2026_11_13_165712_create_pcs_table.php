@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::create('pcs', function (Blueprint $table) {
             $table->id();
             $table->string('admin_server')->nullable();
-            $table->foreignId('group_id')->nullable()->constrained('groups')->nullOnDelete();
+            $table->string('group')->nullable();
             $table->string('device_name')->unique();
-            $table->string('inventory_status')->nullable();
+           
             $table->string('motherboard')->nullable();
             $table->string('cpu')->nullable();
             $table->integer('memory_mb')->nullable();
@@ -29,7 +29,7 @@ return new class extends Migration
             $table->string('optical_drive')->nullable();
             $table->text('monitor')->nullable();
             $table->string('ip_address')->nullable();
-            $table->string('ipv6_address')->nullable();
+            
             $table->timestamps(); 
         });
     }
