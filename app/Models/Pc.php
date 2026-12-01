@@ -13,6 +13,7 @@ class Pc extends Model
 
     protected $fillable = [
         'admin_server',
+        'group_id',
         'group',
         'device_name',
         'inventory_status',
@@ -30,6 +31,10 @@ class Pc extends Model
         'ip_address',
         
     ];
+
+    public function groupId(){
+        return $this->belongsTo(Group::class);
+    }
 
     
 }

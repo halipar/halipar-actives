@@ -7,22 +7,29 @@ use Illuminate\Http\Request;
 
 class PcController extends Controller
 {
-    
+
     public readonly Pc $pc;
 
-    public function __construct(){
+    public function __construct()
+    {
         $this->pc = new Pc();
     }
 
 
     public function index(Request $request)
     {
-        $pcs = PC::when($request->search, function ($query, $search){
-            
-            $cleanSearch = str_replace('.','', $search);
-            return $query->whereRaw("REPLACE(ip_address, '.', '') LIKE ?", ['%'.$cleanSearch.'%']);
+        $query = Pc::query();
 
-        })->get();
+        if($request->filled('pc_ip')){
+            $cleanSearch = str_replace('.','', 'pc_ip');
+            return $query->whereRaw("REPLACE(ip_address, '.', '') LIKE ?", ['%'.$cleanSearch.'%']);
+        }
+
+        if($request->filled('group')){
+            $query->where('group_id', $request->group);
+        }
+
+        $pcs = $query->get();
 
         return view('sys-catalogue/sys_home', compact('pcs'));
     }

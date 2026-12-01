@@ -4,9 +4,17 @@
         <div class="sys-title">
             <h2 class="title">SysCatalogue</h2>
         </div>
-        <form action="" method="GET" class="form-search">
-            <label for="search" class="search">Insira o IP da máquina:</label>
-            <input type="search" name="search" class="search input-search">
+        <form action="{{ route('sys.index') }}" method="GET" class="form-search">
+            <label for="search" class="search">Selecione o grupo:</label>
+            <select name="group" class="group-select">
+                <option selected>Grupos:</option>
+                @foreach ($pcs->unique('group_id') as $group)
+                    <option value="{{$group->group_id}}">{{$group->group}}</option>
+                @endforeach
+               
+            </select>
+            <label for="pc_ip">Insira o IP:</label>
+            <input type="text" name="pc_ip" id="pc_ip" placeholder="Insira o IP aqui...">
             <button type="submit" class="btn btn-success btn-search">Procurar</button>
         </form>
         <div class="machines">
@@ -27,7 +35,7 @@
                         @foreach ($pcs as $pc)
                             <tr>
                                 <th scope="row">{{ $pc->ip_address }}</th>
-                                <td>{{ $pc->group }}GB</td>
+                                <td>{{ $pc->group }}</td>
                                 <td>{{ $pc->total_gb }}GB</td>
                                 <td>{{ $pc->available_gb }}</td>
 
@@ -66,10 +74,9 @@
         </div>
 
 
-<!-------------------------- Modal -->
+        <!-------------------------- Modal -->
 
         <div class="modal fade sys-modal" id="exampleModal" tabindex="-1" role="dialog"
-        
             aria-labelledby="exampleModalLabel" aria-hidden="true">
             <div class="modal-dialog" role="document">
                 <div class="modal-content">

@@ -14,6 +14,7 @@ return new class extends Migration
         Schema::create('pcs', function (Blueprint $table) {
             $table->id();
             $table->string('admin_server')->nullable();
+            $table->foreignId('group_id')->nullable()->constrained('groups');
             $table->string('group')->nullable();
             $table->string('device_name')->unique();
            

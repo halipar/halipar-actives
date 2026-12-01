@@ -2,6 +2,7 @@
 
 namespace App\Console\Commands;
 
+use App\Models\Group;
 use App\Models\Pc;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
@@ -19,15 +20,24 @@ class ImportKscJson extends Command
     {
         $pcs_ksc_json = base_path('kaspersky/pcs_ksc.json'); // pega o arquivo json do ksc
 
-        $ksc_data = json_decode(File::get($pcs_ksc_json), true); // transforma o json em lista
+        $ksc_data = json_decode(File::get($pcs_ksc_json), true);
+        
+        // transforma o json em lista
+
+
 
         foreach ($ksc_data as $pc){ 
+            $group = Group::firstOrCreate([
+                    'name' => $pc['grupo'],
+                ]);
+
             Pc::updateOrCreate(
                 [
                     'device_name' => $pc['device_name'],
                 ],
                 [
                 'admin_server' => $pc['admin_server'],
+                'group_id' => $group->id,
                 'group' => $pc['grupo'],
                 'motherboard' => $pc['motherboard'],
                 'cpu' => $pc['cpu'],
@@ -44,5 +54,7 @@ class ImportKscJson extends Command
             
             ]);
         }
+
+        
     }
 }
