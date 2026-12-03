@@ -7,13 +7,13 @@
         <form action="{{ route('sys.index') }}" method="GET" class="form-search">
             <label for="search" class="search">Selecione o grupo:</label>
             <select name="group" class="group-select">
-                <option selected>Grupos:</option>
+                <option selected >Grupos:</option>
                 @foreach ($pcs->unique('group_id') as $group)
                     <option value="{{$group->group_id}}">{{$group->group}}</option>
                 @endforeach
                
             </select>
-            <label for="pc_ip">Insira o IP:</label>
+            <label for="pc_ip" class="search">Insira o IP:</label>
             <input type="text" name="pc_ip" id="pc_ip" placeholder="Insira o IP aqui...">
             <button type="submit" class="btn btn-success btn-search">Procurar</button>
         </form>

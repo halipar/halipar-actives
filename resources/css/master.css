@@ -5,6 +5,7 @@ html {}
     margin: 0;
     padding: 0;
     font-family: "Source Code Pro", monospace;
+    font-optical-sizing: auto;
 }
 
 body {
@@ -63,10 +64,13 @@ body {
     align-self: start;
 }
 
-th, td {
-  padding: 12px 16px;
-  text-align: left; /* Alinha à esquerda (melhora muito a leitura em relação ao centralizado) */
-  white-space: nowrap; /* Impede que o texto quebre de linha (opcional, se couber na tela) */
+th,
+td {
+    padding: 12px 16px;
+    text-align: left;
+    /* Alinha à esquerda (melhora muito a leitura em relação ao centralizado) */
+    white-space: nowrap;
+    /* Impede que o texto quebre de linha (opcional, se couber na tela) */
 }
 
 

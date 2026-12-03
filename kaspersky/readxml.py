@@ -12,11 +12,13 @@ DIRETORIO_SCRIPT = os.path.dirname(os.path.abspath(__file__))
 
 ARQUIVO_XML = os.path.join(
     DIRETORIO_SCRIPT,
+    "xmlFiles",
     "relatorio_hardware.xml"
 )
 
 ARQUIVO_JSON = os.path.join(
     DIRETORIO_SCRIPT,
+    "jsonFiles",
     "pcs_ksc.json"
 )
 

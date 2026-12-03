@@ -18,7 +18,7 @@ class ImportKscJson extends Command
      */
     public function handle()
     {
-        $pcs_ksc_json = base_path('kaspersky/pcs_ksc.json'); // pega o arquivo json do ksc
+        $pcs_ksc_json = base_path('kaspersky/xmlFiles/pcs_ksc.json'); // pega o arquivo json do ksc
 
         $ksc_data = json_decode(File::get($pcs_ksc_json), true);
         

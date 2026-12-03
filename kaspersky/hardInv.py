@@ -98,6 +98,7 @@ while True:
 # SALVAR XML
 CAMINHO_XML = os.path.join(
     os.path.dirname(os.path.abspath(__file__)),
+    "xmlFiles",
     "relatorio_hardware.xml"
 )
 
@@ -107,5 +108,7 @@ with open(CAMINHO_XML, "wb") as arquivo:
 print("\nRelatório salvo!")
 print("Caminho:", CAMINHO_XML)
 print("Tamanho final:", len(xml_bytes), "bytes")
+
+
 
 s.close()
