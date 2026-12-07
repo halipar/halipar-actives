@@ -23,7 +23,7 @@
                 <table class="table pcs-table table-striped table-light">
                     <thead>
                         <tr>
-                            <th scope="col">IP da máquina:</th>
+                            <th scope="col">Usuário:</th>
                             <th scope="col">Grupo</th>
                             <th scope="col">Memória total</th>
                             <th scope="col">Memória disponível</th>
@@ -34,7 +34,7 @@
                     <tbody>
                         @foreach ($pcs as $pc)
                             <tr>
-                                <th scope="row">{{ $pc->ip_address }}</th>
+                                <th scope="row">{{ $pc->user?->name }}</th>
                                 <td>{{ $pc->group }}</td>
                                 <td>{{ $pc->total_gb }}GB</td>
                                 <td>{{ $pc->available_gb }}</td>

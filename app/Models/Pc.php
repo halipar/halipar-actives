@@ -34,7 +34,7 @@ class Pc extends Model
     ];
 
     public function user(){
-        return $this->belongsTo(KscUser::class);
+        return $this->belongsTo(KscUser::class, 'user_id');
     }
 
     public function group(){
