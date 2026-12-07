@@ -51,7 +51,7 @@ print("Sessão iniciada.")
 r = s.post(
     f"{URL}/ReportManager.ExecuteReportAsync",
     json={
-        "lReportId": 12,
+        "lReportId": 42,
         "pOptions": {}
     }
 )

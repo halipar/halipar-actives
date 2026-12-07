@@ -1,0 +1,454 @@
+[
+    {
+        "hostname": "c856e5e0-076e-4ca0-b24a-b958a501f563",
+        "device_name": "SRVAV2"
+    },
+    {
+        "hostname": "7ecfbced-df85-44db-8a67-da6be5db65d1",
+        "device_name": "DSK-PRO-004"
+    },
+    {
+        "hostname": "8256da17-fd04-4127-a155-be92527630a1",
+        "device_name": "SRVDC"
+    },
+    {
+        "hostname": "195776e9-348c-4c48-937c-2dc67f3df9a8",
+        "device_name": "DSK-PRO-002"
+    },
+    {
+        "hostname": "186e3477-6bf3-4518-a28a-e0d116aac5a1",
+        "device_name": "SRVFS02"
+    },
+    {
+        "hostname": "7f411839-76b8-408f-8be3-0b28e3069b18",
+        "device_name": "DSK-RH-001"
+    },
+    {
+        "hostname": "dd79a173-3abf-4849-b4f7-7c087d9d4b11",
+        "device_name": "DSK-FIN-001"
+    },
+    {
+        "hostname": "92261fc4-976e-411d-8e5b-6c6b5230967f",
+        "device_name": "DSK-FIN-003"
+    },
+    {
+        "hostname": "41584bf2-1fc8-4bee-b4cb-0c2496ccc45a",
+        "device_name": "NOT-EXP-001"
+    },
+    {
+        "hostname": "edd07078-611d-4846-b833-edaa8ba049ea",
+        "device_name": "DSK-JIN-001"
+    },
+    {
+        "hostname": "d22d80b0-f062-4f68-9aa0-da5a9fa9efa1",
+        "device_name": "ALL-EXP-001"
+    },
+    {
+        "hostname": "154ec700-8ba0-4fe0-a1d0-79d4033a03ca",
+        "device_name": "DSK-RCP-001"
+    },
+    {
+        "hostname": "be182bc5-c00b-4758-839e-d6ed92b60b5a",
+        "device_name": "NOT-DEL-001"
+    },
+    {
+        "hostname": "b3237327-5650-4da4-8c61-6f48ec4520f2",
+        "device_name": "NOT-MON-002"
+    },
+    {
+        "hostname": "3d1ad598-80cd-45e1-a235-651ce52ce470",
+        "device_name": "NOT-NOV-001"
+    },
+    {
+        "hostname": "a2f60c59-baa6-4f36-af2f-68dbf45ca77b",
+        "device_name": "W10TS03"
+    },
+    {
+        "hostname": "a3b12285-82de-4d00-a098-045d1d7763bb",
+        "device_name": "NOT-COM-005"
+    },
+    {
+        "hostname": "ac7037bf-a62b-49f5-9d8b-d579c77286a0",
+        "device_name": "W10TS01"
+    },
+    {
+        "hostname": "06bfe102-876d-4710-8902-d4a3d0f2c005",
+        "device_name": "DSK-GRI-002"
+    },
+    {
+        "hostname": "fe66f2a2-dfb6-47e7-b73a-ae911b3381b1",
+        "device_name": "DSK-MON-004"
+    },
+    {
+        "hostname": "65799baf-2d6a-4512-b6cf-3e200030ed2f",
+        "device_name": "DSK-MON-001"
+    },
+    {
+        "hostname": "b7da1777-478f-4898-b76a-fc41bd4b9a3a",
+        "device_name": "DSK-COM-003"
+    },
+    {
+        "hostname": "c777c500-ae80-4bf5-85d1-8381fff62484",
+        "device_name": "NOT-EXP-003"
+    },
+    {
+        "hostname": "86eade4f-d5e8-4cee-9ed5-5454b55c6642",
+        "device_name": "DSK-PRO-001"
+    },
+    {
+        "hostname": "b0923c70-2a21-43af-9478-75e250a4f9bf",
+        "device_name": "DSK-EXP-001"
+    },
+    {
+        "hostname": "d4c94a11-91eb-4c16-9969-ae37e5bfbc3c",
+        "device_name": "DSK-SUP-001"
+    },
+    {
+        "hostname": "9bec9767-2f15-481a-871a-84bc6d253094",
+        "device_name": "ALL-SUP-001"
+    },
+    {
+        "hostname": "f9adb5b9-ece5-4c9c-9934-e00778e20e43",
+        "device_name": "NOT-CRO-001"
+    },
+    {
+        "hostname": "cf5488f0-430a-4cfc-9e96-7b70d0d6b2a8",
+        "device_name": "DSK-CON-003"
+    },
+    {
+        "hostname": "6bf85862-fca5-469a-9301-fcb7457062f4",
+        "device_name": "DSK-SUP-002"
+    },
+    {
+        "hostname": "92cdc15c-111b-4f2e-ab3e-9b7dff9c994b",
+        "device_name": "DSK-FIN-004"
+    },
+    {
+        "hostname": "631f0353-8ab6-41aa-b1f9-e95a85b19b94",
+        "device_name": "NOT-RH-001"
+    },
+    {
+        "hostname": "16e352aa-6925-43e2-baa9-bd7963cc6b54",
+        "device_name": "SRVFSJM"
+    },
+    {
+        "hostname": "5873fbd7-a0d0-45d4-88b7-0408cc63d1b1",
+        "device_name": "DSK-GRI-001"
+    },
+    {
+        "hostname": "fa6e2b45-84f8-4117-9420-007673e08fd9",
+        "device_name": "DSK-FIN-002"
+    },
+    {
+        "hostname": "4c41403c-f734-40ca-9a0f-48f7f8b71360",
+        "device_name": "NOT-EXP-002"
+    },
+    {
+        "hostname": "ea2e07fc-f946-4d8b-bd09-1f0a41fb0afb",
+        "device_name": "NOT-HLP-002"
+    },
+    {
+        "hostname": "aed722a5-06cf-41d0-9002-8b1a58ce86db",
+        "device_name": "NOT-GRI-002"
+    },
+    {
+        "hostname": "f2a3f25e-d05f-4139-9a20-eeb506895f09",
+        "device_name": "NOT-JIN-002"
+    },
+    {
+        "hostname": "059e5fa5-f64b-4d60-bbd6-6bb57e273a3a",
+        "device_name": "NOT-MON-001"
+    },
+    {
+        "hostname": "1209129f-0d11-43ca-90a7-193ae641eaed",
+        "device_name": "NOT-GRI-001"
+    },
+    {
+        "hostname": "494dcf6e-671a-43dd-88fd-74c8e6f8c292",
+        "device_name": "DSK-PRO-005"
+    },
+    {
+        "hostname": "c44b7e54-87a6-42ef-9f88-827dc58b78c4",
+        "device_name": "NOT-EXP-005"
+    },
+    {
+        "hostname": "d6457493-19d7-4807-9408-14aaf68f0996",
+        "device_name": "DSK-RH-002"
+    },
+    {
+        "hostname": "1f92ef4b-4298-46ac-b87e-339d622599d2",
+        "device_name": "ALL-PRE-001"
+    },
+    {
+        "hostname": "868c1c20-2607-4c53-beb6-73cb54e5a097",
+        "device_name": "NOT-COM-006"
+    },
+    {
+        "hostname": "6b6a8184-14ae-4688-8abd-f464593735be",
+        "device_name": "DSK-CON-002"
+    },
+    {
+        "hostname": "a40eaf38-2aca-4e23-9b43-5ade33d556c0",
+        "device_name": "DSK-MON-003"
+    },
+    {
+        "hostname": "a326e0fa-6946-4c7b-8d78-3d80e897b85a",
+        "device_name": "NOT-HLP-001"
+    },
+    {
+        "hostname": "26a22afa-8dc0-4c64-a4db-b5c994f9fcf8",
+        "device_name": "NOT-COM-007"
+    },
+    {
+        "hostname": "4f0c9507-3066-4027-8c5f-5fac15b75741",
+        "device_name": "NOT-COM-002"
+    },
+    {
+        "hostname": "3f1d630d-3fe7-4200-8752-e1623836768c",
+        "device_name": "NOT-FIN-001"
+    },
+    {
+        "hostname": "4ba768d0-3c7e-451a-a344-505ea6798987",
+        "device_name": "DSK-DEL-001"
+    },
+    {
+        "hostname": "3f2d5fc8-65b2-4f3f-99cc-4ac6a53b522a",
+        "device_name": "NOT-FIN-003"
+    },
+    {
+        "hostname": "3e74a206-8d05-464f-8cb0-d43aac167112",
+        "device_name": "ALL-PRO-002"
+    },
+    {
+        "hostname": "29f874ac-80bd-40e8-8944-c6ae89be8e38",
+        "device_name": "ALL-PRO-003"
+    },
+    {
+        "hostname": "3597787a-f9e2-440c-a063-ceaa34b726f5",
+        "device_name": "DSK-CON-001"
+    },
+    {
+        "hostname": "2e8e5b91-e176-454b-bb76-52dc33cd8386",
+        "device_name": "DSK-PRO-003"
+    },
+    {
+        "hostname": "b6700499-8d42-42ae-a450-b78eeaa507f2",
+        "device_name": "W10SRV"
+    },
+    {
+        "hostname": "3f17b00f-f47c-4c70-95c2-8e66b1d2ab38",
+        "device_name": "IMAC-0DDFBD"
+    },
+    {
+        "hostname": "0d27bc58-0b08-47a1-9ccf-d63c1253f7c1",
+        "device_name": "BRN30055CF124F8"
+    },
+    {
+        "hostname": "efd8ba2c-cdca-45a7-8c14-505225f1ef26",
+        "device_name": "EPSON08C3BB"
+    },
+    {
+        "hostname": "bb976c89-3329-4fa5-b562-f3295722400f",
+        "device_name": "BRN94DDF83CA6E6"
+    },
+    {
+        "hostname": "011d2248-e054-4261-8995-9f1eb051ad1a",
+        "device_name": "BRNB422008112A3"
+    },
+    {
+        "hostname": "d5a10e6a-7c2e-4ce7-ae4a-dbf84737fe54",
+        "device_name": "USUARIO-PC"
+    },
+    {
+        "hostname": "57902aaf-917d-430e-8c50-3ccb7587ef64",
+        "device_name": "DAIANE-PC"
+    },
+    {
+        "hostname": "0424b55d-1cad-40a5-84e9-aeb00a8a0ad9",
+        "device_name": "DSK-FIN-007"
+    },
+    {
+        "hostname": "ade4d083-3113-4ba1-943b-327662bb36a9",
+        "device_name": "DSK-FIN-008"
+    },
+    {
+        "hostname": "eb678102-9477-421b-8910-a89901c0c656",
+        "device_name": "DSK-FIN-005"
+    },
+    {
+        "hostname": "119b2c31-2af7-43d1-967d-ecc3d2b9ae67",
+        "device_name": "DSK-FIN-006"
+    },
+    {
+        "hostname": "709170e9-4c3f-492f-a374-78a7f25ce64b",
+        "device_name": "NOT-TI"
+    },
+    {
+        "hostname": "3a95d9ce-f167-4a2b-a527-8629638f3867",
+        "device_name": "DSK-RH-004"
+    },
+    {
+        "hostname": "adaa725b-f3fe-4669-bd63-d8f36e1c3371",
+        "device_name": "NOT-RH-002"
+    },
+    {
+        "hostname": "11aaec46-d7e0-4877-9271-5e9e51533ad0",
+        "device_name": "NOT-GRI-003"
+    },
+    {
+        "hostname": "bfaddb68-fe52-4c37-9ec5-98672eee085c",
+        "device_name": "DSK-SUP-003"
+    },
+    {
+        "hostname": "6c192019-84bf-4b6f-a34e-8316a1083bbb",
+        "device_name": "NOT-DP-001"
+    },
+    {
+        "hostname": "fe723bdf-ac28-4250-9de2-e77459fce313",
+        "device_name": "NOT-FIN-004"
+    },
+    {
+        "hostname": "f705667d-4abf-48fc-ab36-35b39a350acd",
+        "device_name": "NOT-TI-002"
+    },
+    {
+        "hostname": "bf377c88-2cec-4934-8307-fbeb5f17a786",
+        "device_name": "NOT-DTC-001"
+    },
+    {
+        "hostname": "e45efbb5-41da-4fbf-9c41-cca582aed5ce",
+        "device_name": "ALL-GRI-002"
+    },
+    {
+        "hostname": "56f30d0b-2f06-4f7b-b5f7-56b569e87e42",
+        "device_name": "DESKTOP-HOIOH31"
+    },
+    {
+        "hostname": "061439f7-11a1-49f3-954c-36d6eba6eaa9",
+        "device_name": "DSK-AUD-001"
+    },
+    {
+        "hostname": "f22f02fa-6918-43bb-a20b-8586999bdb30",
+        "device_name": "DSK-COM-002"
+    },
+    {
+        "hostname": "763bb3bd-4ae7-49d7-9bda-5801d867d484",
+        "device_name": "DSK-COM-004"
+    },
+    {
+        "hostname": "6bff0090-864f-4911-81c9-673e2ad2815d",
+        "device_name": "DSK-EXP-002"
+    },
+    {
+        "hostname": "978f1e51-4eba-4af6-9b1b-396e814e3421",
+        "device_name": "DSK-EXP-003"
+    },
+    {
+        "hostname": "e9c17ae7-b7bd-4fe6-aff9-ece4a1061ef0",
+        "device_name": "DSK-EXP-005"
+    },
+    {
+        "hostname": "2eb05080-30c1-4b00-bea6-70e4b862d238",
+        "device_name": "DSK-PRO-006"
+    },
+    {
+        "hostname": "f3028762-b8e9-4037-9211-2e08ae8e8ce6",
+        "device_name": "DSK-REC-001"
+    },
+    {
+        "hostname": "b7469d7a-76ee-4465-814b-53823abbe889",
+        "device_name": "EFW-0C5C7C5947"
+    },
+    {
+        "hostname": "996839b4-52d5-432d-b9d0-600f2202afdd",
+        "device_name": "NOT-COM-001"
+    },
+    {
+        "hostname": "9ee04ebf-00cc-486a-972c-2d19298c9bd6",
+        "device_name": "NOT-COM-003"
+    },
+    {
+        "hostname": "671bb4c4-e0db-4979-b169-354be296aa90",
+        "device_name": "NOT-COM-004"
+    },
+    {
+        "hostname": "3b10b1c0-82e2-4e92-9e97-5902c8f23b57",
+        "device_name": "NOTE-CRO-001"
+    },
+    {
+        "hostname": "5f912073-ce3a-457c-9ded-a0aba34dccbd",
+        "device_name": "NOTE-JIN-001"
+    },
+    {
+        "hostname": "63781801-a892-4496-a589-5447a8e38c0f",
+        "device_name": "NOTE-MON-001"
+    },
+    {
+        "hostname": "48c29f0f-7a52-4c12-af44-67056e1d65f0",
+        "device_name": "NOT-EXP-004"
+    },
+    {
+        "hostname": "7b5042f0-73f8-4547-aceb-fd992ae510c2",
+        "device_name": "NOT-FIN-002"
+    },
+    {
+        "hostname": "a41ecac9-96b2-49de-857e-5e70cb36386b",
+        "device_name": "NOT-MKT-01"
+    },
+    {
+        "hostname": "07fd8faa-fa45-4dd4-8583-7178c54b0b4e",
+        "device_name": "NOT-RES-001"
+    },
+    {
+        "hostname": "bbd2d795-2ed0-4e0e-a1b4-7fde8699b3b1",
+        "device_name": "NOT-RH-003"
+    },
+    {
+        "hostname": "5ad3f8e1-52f0-427e-9895-f074b1afa14b",
+        "device_name": "NOT-TI-002~~106310"
+    },
+    {
+        "hostname": "420dfbc8-fc8e-489d-a19a-63000a70ffec",
+        "device_name": "NOT-TI-STREAMIN"
+    },
+    {
+        "hostname": "440d1663-32ba-4782-8982-4f9dc4ca940f",
+        "device_name": "SRVDC01"
+    },
+    {
+        "hostname": "ea4532dd-5121-49a7-ba70-3d01a0b93157",
+        "device_name": "SRVDC02"
+    },
+    {
+        "hostname": "d6e328ea-b5c2-4bc4-99ad-b3fcbf3c6bbd",
+        "device_name": "SRVFS01"
+    },
+    {
+        "hostname": "e8deeb63-cf66-4603-a6f6-1ce64508f1e6",
+        "device_name": "SRVTS01"
+    },
+    {
+        "hostname": "01deae65-d218-4070-8511-2788001751a3",
+        "device_name": "SRVTS02"
+    },
+    {
+        "hostname": "b0cba696-c09d-4d07-8ac5-d646ffd94e28",
+        "device_name": "TRUENAS"
+    },
+    {
+        "hostname": "4d05339b-1244-4f15-8879-119f8b9165c5",
+        "device_name": "NOT-TI-001"
+    },
+    {
+        "hostname": "3472a2ca-9146-43fe-9863-95f5685f62bd",
+        "device_name": "DSK-RESERVA-001"
+    },
+    {
+        "hostname": "d1bb625f-8a15-4384-a8fb-5454321c677f",
+        "device_name": "WKS005"
+    },
+    {
+        "hostname": "5414af49-a3f0-4205-b40f-faa4de90b5f6",
+        "device_name": "DSK-EST-002"
+    }
+]

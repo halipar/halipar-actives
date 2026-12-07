@@ -13,6 +13,7 @@ class Pc extends Model
 
     protected $fillable = [
         'admin_server',
+        'user_id',
         'group_id',
         'group',
         'device_name',
@@ -32,9 +33,14 @@ class Pc extends Model
         
     ];
 
-    public function groupId(){
+    public function user(){
+        return $this->belongsTo(KscUser::class);
+    }
+
+    public function group(){
         return $this->belongsTo(Group::class);
     }
+
 
     
 }

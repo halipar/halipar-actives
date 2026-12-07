@@ -17,7 +17,7 @@ return new class extends Migration
             $table->foreignId('group_id')->nullable()->constrained('groups');
             $table->string('group')->nullable();
             $table->string('device_name')->unique();
-           
+            $table->foreignId('user_id')->nullable()->constrained('ksc_users');
             $table->string('motherboard')->nullable();
             $table->string('cpu')->nullable();
             $table->integer('memory_mb')->nullable();

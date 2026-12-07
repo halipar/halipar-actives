@@ -3,10 +3,12 @@
 namespace App\Console\Commands;
 
 use App\Models\Group;
+use App\Models\KscUser;
 use App\Models\Pc;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
 use Illuminate\Console\Command;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 
 #[Signature('app:import-ksc-json')]
@@ -18,15 +20,22 @@ class ImportKscJson extends Command
      */
     public function handle()
     {
-        $pcs_ksc_json = base_path('kaspersky/xmlFiles/pcs_ksc.json'); // pega o arquivo json do ksc
 
-        $ksc_data = json_decode(File::get($pcs_ksc_json), true);
+        $users_ksc_json = base_path('kaspersky/jsonFiles/users_ksc.json');
+       // $ksc_hostname = base_path('kaspersky/jsonFiles/hostname.json'); 
+        $pcs_ksc_json = base_path('kaspersky/jsonFiles/pcs_ksc.json'); // pega o arquivo json do ksc
+
         
-        // transforma o json em lista
+
+        $ksc_hw = json_decode(File::get($pcs_ksc_json), true);
+
+        $ksc_user = json_decode(File::get($users_ksc_json), true);
+        
+       
 
 
-
-        foreach ($ksc_data as $pc){ 
+// LISTA DE HARDWARE
+        foreach ($ksc_hw as $pc){ 
             $group = Group::firstOrCreate([
                     'name' => $pc['grupo'],
                 ]);
@@ -54,6 +63,43 @@ class ImportKscJson extends Command
             
             ]);
         }
+
+// LISTA DE USERS
+
+        foreach($ksc_user as $user){
+            $group = Group::firstOrCreate([
+                    'name' => $user['group'],
+                ]);
+            
+        KscUser::updateOrCreate(
+            [
+                "admin_server" => $user["admin_server"],
+                "group" => $user["group"],
+                "group_id" => $group->id,
+                "dns_name" => $user["dns_name"],
+                "dns_domain" => $user["dns_domain"],
+                "device" => $user["device"],
+                "status" => $user["status"],
+                "name" => $user["name"],
+                "email" => $user["email"],
+                "dept" => $user["dept"],
+                "brand" => $user["brand"],
+                "manager" => $user["manager"],
+                "phone" => $user["phone"],
+                "cellphone" => $user["cellphone"]
+            ]
+        );
+
+        }
+
+        KscUser::where('device', 'LIKE', '%w%ts%')->delete();
+        KscUser::where('name', 'LIKE', '%Admin%')->delete();
+
+        DB::table('pcs')->join('ksc_users', 'pcs.device_name', '=', 'ksc_users.device')
+        ->update([
+            'pcs.user_id' => DB::raw('ksc_users.id')
+        ]);
+
 
         
     }

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <data>
 	<summary>
-		<heading>Report on hardware registry</heading>
+		<heading>00 Inventário de Hardware</heading>
 		<subhead>Relatório do registro de hardware</subhead>
 		<description>Este relatório fornece informações sobre a placa-mãe, CPU, RAM e discos rígidos. Este relatório é gerado para um único grupo: &quot;Dispositivos gerenciados&quot;</description>
-		<generation_date>dezembro  3, 2026 16:40:05</generation_date>
+		<generation_date>dezembro  4, 2026 17:19:45</generation_date>
 		<totals>
 			<record>
-				<field name="Número total de dispositivos" order="0" value="812"/>
+				<field name="Número total de dispositivos" order="0" value="811"/>
 			</record>
 			<reccount>1</reccount>
 			<totreccount>1</totreccount>
@@ -74,6 +74,10 @@
 			</field>
 			<field>
 				<name>Endereço IP</name>
+				<order>0</order>
+			</field>
+			<field>
+				<name>Endereço IPv6</name>
 				<order>0</order>
 			</field>
 		</fields>
@@ -197,7 +201,7 @@
 			<field value="Adaptador de som"/>
 			<field value="USB Audio Device"/>
 			<field value="Microsoft"/>
-			<field value="13"/>
+			<field value="12"/>
 		</record>
 		<record>
 			<field value="Adaptador de som"/>
@@ -1552,6 +1556,7 @@
 			<field value=""/>
 			<field value="Generic Monitor (LG HD), Generic Monitor (E2041) (SerialNumber)"/>
 			<field value="10.10.0.216"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1569,6 +1574,7 @@
 			<field value=""/>
 			<field value="Generic Monitor (DELL E1916H)"/>
 			<field value="10.10.0.172"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1586,6 +1592,7 @@
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.177"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1594,15 +1601,16 @@
 			<field value="0CMXM4"/>
 			<field value="11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz"/>
 			<field value="8192"/>
-			<field value="SAMSUNG MZAL4256HBJD-00BL2 46/256"/>
+			<field value="SAMSUNG MZAL4256HBJD-00BL2 45/256"/>
 			<field value="256"/>
-			<field value="46"/>
+			<field value="45"/>
 			<field value="Intel(R) UHD Graphics"/>
 			<field value="Intel(R) Wireless-AC 9462 (00:D7:6D:64:BE:F5), Bluetooth Device (Personal Area Network) (00:D7:6D:64:BE:F9)"/>
-			<field value="Realtek Audio, USB Audio Device, Tecnologia Intel® Smart Sound para áudio USB"/>
+			<field value="Realtek Audio, Tecnologia Intel® Smart Sound para áudio USB"/>
 			<field value=""/>
 			<field value="Generic Monitor (SME1920) (HQCC500426), Integrated Monitor"/>
 			<field value="10.10.0.204"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1619,7 +1627,8 @@
 			<field value="Intel(R) Display Audio, Realtek Audio"/>
 			<field value=""/>
 			<field value="Integrated Monitor"/>
-			<field value="10.10.1.108"/>
+			<field value="10.10.0.173"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1628,15 +1637,16 @@
 			<field value="0XFWHV       "/>
 			<field value="Intel(R) Core(TM) i5-3470S CPU @ 2.90GHz"/>
 			<field value="8192"/>
-			<field value="HKM256S22A-TMCZV 187/256"/>
+			<field value="HKM256S22A-TMCZV 186/256"/>
 			<field value="256"/>
-			<field value="187"/>
+			<field value="186"/>
 			<field value="Intel(R) HD Graphics"/>
 			<field value="Realtek PCIe GbE Family Controller (A4:1F:72:F5:D2:CD)"/>
 			<field value="High Definition Audio Device, Áudio Intel(R) para telas"/>
 			<field value=""/>
 			<field value="Generic Monitor (22B30HM23) (230Q4XA007824), ACER S271HL"/>
 			<field value="10.10.0.145"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1645,15 +1655,16 @@
 			<field value="08NPPY"/>
 			<field value="Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz"/>
 			<field value="8192"/>
-			<field value="HUSKY SSD 256GB 182/256"/>
+			<field value="HUSKY SSD 256GB 185/256"/>
 			<field value="256"/>
-			<field value="182"/>
+			<field value="185"/>
 			<field value="Intel(R) HD Graphics 630"/>
 			<field value="Realtek PCIe GbE Family Controller (D0:94:66:A2:A9:14)"/>
 			<field value="Áudio Intel(R) para telas, Realtek Audio"/>
 			<field value=""/>
 			<field value="PnP-Monitor (Standard) (HDK1P31P15WM), PnP-Monitor (Standard)"/>
 			<field value="10.10.0.142"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1662,15 +1673,16 @@
 			<field value="H310M H 2.0"/>
 			<field value="Intel(R) Pentium(R) Gold G5400 CPU @ 3.70GHz"/>
 			<field value="8192"/>
-			<field value="Patriot Burst Elite 240GB 141/240"/>
+			<field value="Patriot Burst Elite 240GB 137/240"/>
 			<field value="240"/>
-			<field value="141"/>
+			<field value="137"/>
 			<field value="Intel(R) UHD Graphics 610"/>
 			<field value="Realtek Gaming GbE Family Controller (B4:2E:99:83:B9:F4)"/>
 			<field value="Realtek High Definition Audio, Áudio Intel(R) para telas"/>
 			<field value=""/>
 			<field value="Generic Monitor (LG HD), Generic Monitor (E1960)"/>
 			<field value="10.10.0.180"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1679,15 +1691,16 @@
 			<field value="05P0NX "/>
 			<field value="Intel(R) Core(TM) i3-3220 CPU @ 3.30GHz"/>
 			<field value="4096"/>
-			<field value="Maxtor Z1 SSD 240GB 74/240"/>
+			<field value="Maxtor Z1 SSD 240GB 78/240"/>
 			<field value="240"/>
-			<field value="74"/>
+			<field value="78"/>
 			<field value="Intel(R) HD Graphics"/>
 			<field value="Bluetooth Device (Personal Area Network) (9C:2A:70:89:35:B4), Dell Wireless 1703 802.11b|g|n (2.4GHz) (9C:2A:70:89:35:B3), TP-LINK Gigabit Ethernet USB Adapter (D0:37:45:3B:9D:B9), Qualcomm Atheros AR8161 PCI-E Gigabit Ethernet Controller (NDIS 6.30) (90:B1:1C:F5:A6:68)"/>
 			<field value="Realtek Audio"/>
 			<field value="PLDS DVD+-RW DS-8A8SH"/>
 			<field value="Generic PnP Monitor"/>
 			<field value="10.10.0.78"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1696,15 +1709,16 @@
 			<field value="02YRK5       "/>
 			<field value="Intel(R) Core(TM) i3-4130 CPU @ 3.40GHz"/>
 			<field value="4096"/>
-			<field value="CT240BX500SSD1 137/240"/>
+			<field value="CT240BX500SSD1 136/240"/>
 			<field value="240"/>
-			<field value="137"/>
+			<field value="136"/>
 			<field value="Intel(R) HD Graphics 4400"/>
 			<field value="Realtek PCIe GbE Family Controller (78:2B:CB:ED:57:64), Bluetooth Device (Personal Area Network), Dell Wireless 1705 802.11b/g/n (2.4GHZ)"/>
 			<field value="High Definition Audio Device"/>
 			<field value="HL-DT-ST DVD+-RW GHB0N"/>
 			<field value="PnP-Monitor (Standard) (FCFPK456397M)"/>
 			<field value="10.10.0.213"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1722,6 +1736,7 @@
 			<field value=""/>
 			<field value="Generic PnP Monitor"/>
 			<field value="10.10.0.189"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1730,15 +1745,16 @@
 			<field value="0YJ00M"/>
 			<field value="Intel(R) Core(TM) i5-10500H CPU @ 2.50GHz"/>
 			<field value="8192"/>
-			<field value="IM2P33F3A NVMe ADATA 256GB 65/256"/>
+			<field value="IM2P33F3A NVMe ADATA 256GB 64/256"/>
 			<field value="256"/>
-			<field value="65"/>
+			<field value="64"/>
 			<field value="NVIDIA GeForce GTX 1650, Intel(R) UHD Graphics"/>
 			<field value="Killer(R) Wi-Fi 6 AX1650i 160MHz Wireless Network Adapter (201NGW) (F4:26:79:C1:3D:BA), TAP-Windows Adapter V9 (00:FF:4A:BC:96:60), Wintun Userspace Tunnel, Realtek PCIe GbE Family Controller (60:18:95:75:91:84)"/>
 			<field value="Realtek Audio, Áudio Intel(R) para telas, NVIDIA High Definition Audio, Tecnologia Intel® Smart Sound, NVIDIA Virtual Audio Device (Wave Extensible) (WDM)"/>
 			<field value=""/>
 			<field value="Integrated Monitor, Generic Monitor (24B35HM2) (27ZP1XA015358)"/>
 			<field value="10.10.1.59"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1747,15 +1763,16 @@
 			<field value="LNVNB161216"/>
 			<field value="13th Gen Intel(R) Core(TM) i5-13420H"/>
 			<field value="8192"/>
-			<field value="SAMSUNG MZAL4256HBJD-00BL2 87/256"/>
+			<field value="SAMSUNG MZAL4256HBJD-00BL2 86/256"/>
 			<field value="256"/>
-			<field value="87"/>
+			<field value="86"/>
 			<field value="Intel(R) UHD Graphics"/>
 			<field value="Bluetooth Device (Personal Area Network) (E0:D5:5D:06:EE:82), Intel(R) Wi-Fi 6 AX203 (E0:D5:5D:06:EE:7E), Realtek PCIe GbE Family Controller (60:C7:27:42:20:B0)"/>
 			<field value="Realtek High Definition Audio(SST)"/>
 			<field value=""/>
 			<field value="PnP-Monitor (Standard) (27ZQ1XA003782), PnP-Monitor (Standard)"/>
 			<field value="10.10.0.107"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1764,15 +1781,16 @@
 			<field value="3102"/>
 			<field value="Intel(R) Core(TM) i5-7400 CPU @ 3.00GHz"/>
 			<field value="4096"/>
-			<field value="Lexar 128GB SSD 66/128"/>
+			<field value="Lexar 128GB SSD 67/128"/>
 			<field value="128"/>
-			<field value="66"/>
+			<field value="67"/>
 			<field value="Intel(R) HD Graphics 630"/>
 			<field value="Realtek PCIe GbE Family Controller (64:1C:67:8C:84:36)"/>
 			<field value="Realtek High Definition Audio, Áudio Intel(R) para telas"/>
 			<field value="HL-DT-ST DVDRAM GUE0N"/>
 			<field value="Generic PnP Monitor, Generic PnP Monitor"/>
 			<field value="10.10.0.61"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1781,15 +1799,16 @@
 			<field value="H61H2-M2"/>
 			<field value="Intel(R) Core(TM) i3-2100 CPU @ 3.10GHz"/>
 			<field value="6144"/>
-			<field value="CT240BX500SSD1 112/240"/>
+			<field value="CT240BX500SSD1 111/240"/>
 			<field value="240"/>
-			<field value="112"/>
+			<field value="111"/>
 			<field value="Intel(R) HD Graphics"/>
 			<field value="Qualcomm Atheros AR8152 PCI-E Fast Ethernet Controller (NDIS 6.30) (10:78:D2:B0:FD:95), Microsoft KM-TEST Loopback Adapter (02:00:4C:4F:4F:50)"/>
 			<field value="High Definition Audio Device, High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor"/>
 			<field value="10.10.0.210"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1798,15 +1817,16 @@
 			<field value="08NPPY"/>
 			<field value="Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz"/>
 			<field value="4096"/>
-			<field value="Patriot Burst Elite 240GB 170/240"/>
+			<field value="Patriot Burst Elite 240GB 169/240"/>
 			<field value="240"/>
-			<field value="170"/>
+			<field value="169"/>
 			<field value="Intel(R) HD Graphics 630"/>
 			<field value="Realtek PCIe GbE Family Controller (D0:94:66:A2:A8:BB)"/>
 			<field value="Áudio Intel(R) para telas, Realtek Audio"/>
 			<field value="HL-DT-ST DVD+-RW GU90N"/>
 			<field value="Generic PnP Monitor (230Q3XA020380), Generic PnP Monitor (FX01536053377)"/>
 			<field value="10.10.0.222"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1815,15 +1835,16 @@
 			<field value="H310M H 2.0"/>
 			<field value="Intel(R) Pentium(R) Gold G5400 CPU @ 3.70GHz"/>
 			<field value="8192"/>
-			<field value="CT240BX500SSD1 115/240"/>
+			<field value="CT240BX500SSD1 114/240"/>
 			<field value="240"/>
-			<field value="115"/>
+			<field value="114"/>
 			<field value="Intel(R) UHD Graphics 610"/>
 			<field value="Realtek Gaming GbE Family Controller (B4:2E:99:83:BE:BF)"/>
 			<field value="Realtek High Definition Audio, Áudio Intel(R) para telas, USB Audio Device"/>
 			<field value=""/>
 			<field value="PnP-Monitor (Standard), PnP-Monitor (Standard)"/>
 			<field value="10.10.0.138"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1832,15 +1853,16 @@
 			<field value="B75M-D3H"/>
 			<field value="Intel(R) Core(TM) i3-3220 CPU @ 3.30GHz"/>
 			<field value="6144"/>
-			<field value="HUSKY SSD 256GB ATA Device 184/256"/>
+			<field value="HUSKY SSD 256GB ATA Device 183/256"/>
 			<field value="256"/>
-			<field value="184"/>
+			<field value="183"/>
 			<field value="Intel(R) HD Graphics"/>
 			<field value="Realtek PCIe GbE Family Controller (90:2B:34:F4:1F:A5)"/>
 			<field value="Áudio Intel(R) para telas, High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor (ZOKQ9XA004922), Generic PnP Monitor"/>
 			<field value="10.10.0.207"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1858,6 +1880,7 @@
 			<field value=""/>
 			<field value="Generic PnP Monitor (312AZHY9G249), Generic PnP Monitor"/>
 			<field value="10.10.0.193"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1866,15 +1889,16 @@
 			<field value="H81"/>
 			<field value="Intel(R) Core(TM) i5-4570 CPU @ 3.20GHz"/>
 			<field value="16384"/>
-			<field value="MCR-RPRF-480GB 336/480"/>
+			<field value="MCR-RPRF-480GB 335/480"/>
 			<field value="480"/>
-			<field value="336"/>
+			<field value="335"/>
 			<field value="Intel(R) HD Graphics 4600"/>
 			<field value="Realtek PCIe GbE Family Controller (00:E0:4C:A5:0E:9D)"/>
 			<field value="Áudio Intel(R) para telas, High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor (ZOKQ9XA001854)"/>
 			<field value="10.10.1.69"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1892,6 +1916,7 @@
 			<field value=""/>
 			<field value="Generic PnP Monitor, Generic PnP Monitor"/>
 			<field value="10.10.0.186"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1909,6 +1934,7 @@
 			<field value="HL-DT-ST DVD-RAM GHC0N"/>
 			<field value="Generic PnP Monitor (KCYG8XA033581), Generic PnP Monitor (RY025722AA27)"/>
 			<field value="10.10.0.169"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1917,15 +1943,16 @@
 			<field value="0CMXM4"/>
 			<field value="11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz"/>
 			<field value="8192"/>
-			<field value="NVMe KBG40ZNS256G NVMe KIOXIA 256GB 86/256"/>
+			<field value="NVMe KBG40ZNS256G NVMe KIOXIA 256GB 64/256"/>
 			<field value="256"/>
-			<field value="86"/>
+			<field value="64"/>
 			<field value="Intel(R) UHD Graphics"/>
 			<field value="Bluetooth Device (Personal Area Network) (00:D7:6D:64:C8:77), Intel(R) Wireless-AC 9462 (00:D7:6D:64:C8:73)"/>
 			<field value="Realtek Audio, Tecnologia Intel® Smart Sound para áudio USB"/>
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.133"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1943,6 +1970,7 @@
 			<field value=""/>
 			<field value="Generic Monitor (24B35HM2) (27ZP1XA015390)"/>
 			<field value="10.10.0.194"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1960,6 +1988,7 @@
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.168"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1977,6 +2006,7 @@
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.38"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -1994,6 +2024,7 @@
 			<field value=""/>
 			<field value="Generic Monitor (24B30HM2) (ZOKQ9XA001699), Integrated Monitor"/>
 			<field value="10.10.0.34"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2011,6 +2042,7 @@
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.0.202"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2019,15 +2051,16 @@
 			<field value="LNVNB161216"/>
 			<field value="12th Gen Intel(R) Core(TM) i5-1235U"/>
 			<field value="8192"/>
-			<field value="SAMSUNG MZAL4256HBJD-00BL2 110/256"/>
+			<field value="SAMSUNG MZAL4256HBJD-00BL2 113/256"/>
 			<field value="256"/>
-			<field value="110"/>
+			<field value="113"/>
 			<field value="Intel(R) UHD Graphics"/>
 			<field value="Realtek PCIe GbE Family Controller (60:C7:27:1E:87:A9), Intel(R) Wireless-AC 9560 (6C:2F:80:79:1E:59), Bluetooth Device (Personal Area Network) (6C:2F:80:79:1E:5D)"/>
 			<field value="Realtek High Definition Audio(SST)"/>
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.98"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2036,15 +2069,16 @@
 			<field value="LNVNB161216"/>
 			<field value="AMD Ryzen 5 5625U with Radeon Graphics"/>
 			<field value="8192"/>
-			<field value="NVMe IM2P33F4 256GB 104/256"/>
+			<field value="NVMe IM2P33F4 256GB 103/256"/>
 			<field value="256"/>
-			<field value="104"/>
+			<field value="103"/>
 			<field value="AMD Radeon (TM) Graphics"/>
 			<field value="Bluetooth Device (Personal Area Network) (F4:6A:DD:7A:F7:D4), Realtek PCIe GbE Family Controller (D8:CB:8A:D7:F9:A5), Realtek 8822CE Wireless LAN 802.11ac PCI-E NIC (F4:6A:DD:7A:F7:D3)"/>
 			<field value="Realtek High Definition Audio, AMD High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Generic Monitor (22B35HM23) (230P3XA016056), Integrated Monitor"/>
 			<field value="10.10.1.73"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2062,6 +2096,7 @@
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.0.153"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2070,15 +2105,16 @@
 			<field value="LNVNB161216"/>
 			<field value="Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz"/>
 			<field value="8192"/>
-			<field value="CT240BX500SSD1 127/240"/>
+			<field value="CT240BX500SSD1 131/240"/>
 			<field value="240"/>
-			<field value="127"/>
+			<field value="131"/>
 			<field value="Intel(R) UHD Graphics 620"/>
-			<field value="Intel(R) Dual Band Wireless-AC 3165 (46:96:E1:11:E6:6C), TAP-Windows Adapter V9 (00:FF:9D:F7:1A:61), Bluetooth Device (Personal Area Network) (5C:CD:5B:34:4D:0A), TP-LINK Gigabit Ethernet USB Adapter (D0:37:45:3B:D9:E5), Wintun Userspace Tunnel"/>
+			<field value="Intel(R) Dual Band Wireless-AC 3165 (6E:E4:FB:0B:B5:A5), TAP-Windows Adapter V9 (00:FF:9D:F7:1A:61), Bluetooth Device (Personal Area Network) (5C:CD:5B:34:4D:0A), TP-LINK Gigabit Ethernet USB Adapter (D0:37:45:3B:D9:E5), Wintun Userspace Tunnel"/>
 			<field value="Áudio Intel(R) para telas, Realtek High Definition Audio(SST)"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor"/>
 			<field value="10.10.0.162"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2087,15 +2123,16 @@
 			<field value="TUF GAMING B760M-PLUS WIFI II"/>
 			<field value="13th Gen Intel(R) Core(TM) i7-13700F"/>
 			<field value="32768"/>
-			<field value="KINGSTON SNV3S1000G 732/1000, WD Green 2.5 1000GB 1000/1000"/>
+			<field value="KINGSTON SNV3S1000G 730/1000, WD Green 2.5 1000GB 1000/1000"/>
 			<field value="2000"/>
-			<field value="1732"/>
+			<field value="1730"/>
 			<field value="NVIDIA GeForce RTX 4060"/>
 			<field value="MediaTek Wi-Fi 6E MT7922 (RZ616) 160MHz Wireless LAN Card, Realtek Gaming 2.5GbE Family Controller (CC:28:AA:77:2C:EF)"/>
 			<field value="Realtek High Definition Audio, NVIDIA High Definition Audio, NVIDIA Virtual Audio Device (Wave Extensible) (WDM)"/>
 			<field value=""/>
 			<field value="Generic Monitor (E2350)"/>
 			<field value="10.10.1.37"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2113,6 +2150,7 @@
 			<field value=""/>
 			<field value="PnP-Monitor (Standard) (27ZP1XA013566)"/>
 			<field value="10.10.0.208"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2121,15 +2159,16 @@
 			<field value="TUF GAMING B760M-PLUS WIFI II"/>
 			<field value="13th Gen Intel(R) Core(TM) i7-13700F"/>
 			<field value="32768"/>
-			<field value="WD Green 2.5 1000GB 387/1000, NVMe KINGSTON SNV3S1000G 718/1000"/>
+			<field value="WD Green 2.5 1000GB 387/1000, NVMe KINGSTON SNV3S1000G 720/1000"/>
 			<field value="2000"/>
-			<field value="1105"/>
+			<field value="1107"/>
 			<field value="NVIDIA GeForce RTX 4060"/>
 			<field value="Realtek Gaming 2.5GbE Family Controller (10:7C:61:D5:DF:4F)"/>
 			<field value="High Definition Audio Device, NVIDIA High Definition Audio, NVIDIA Virtual Audio Device (Wave Extensible) (WDM)"/>
 			<field value=""/>
 			<field value="Generic Monitor (Acer V246HL) (LXMAA0064223)"/>
 			<field value="10.10.0.100"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2147,6 +2186,7 @@
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.125"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2155,15 +2195,16 @@
 			<field value="LNVNB161216"/>
 			<field value="AMD Ryzen 5 7520U with Radeon Graphics"/>
 			<field value="8192"/>
-			<field value="SKHynix_HFS256GEJ4X112N 149/256"/>
+			<field value="SKHynix_HFS256GEJ4X112N 148/256"/>
 			<field value="256"/>
-			<field value="149"/>
+			<field value="148"/>
 			<field value="AMD Radeon(TM) 610M"/>
 			<field value="Realtek PCIe GbE Family Controller (60:C7:27:50:7A:52), MediaTek Wi-Fi 6 MT7921 Wireless LAN Card (C4:13:75:6F:B7:D3), TAP-Windows Adapter V9 (00:FF:82:27:69:0F), Bluetooth Device (Personal Area Network) (C4:13:75:6F:B7:D4), Wintun Userspace Tunnel"/>
 			<field value="Realtek High Definition Audio, AMD High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.62"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2181,6 +2222,7 @@
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.0.143"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2189,15 +2231,16 @@
 			<field value="LNVNB161216"/>
 			<field value="AMD Ryzen 5 5625U with Radeon Graphics"/>
 			<field value="8192"/>
-			<field value="NVMe IM2P33F4 256GB 40/256"/>
+			<field value="NVMe IM2P33F4 256GB 42/256"/>
 			<field value="256"/>
-			<field value="40"/>
+			<field value="42"/>
 			<field value="AMD Radeon (TM) Graphics"/>
 			<field value="Bluetooth Device (Personal Area Network) (B8:1E:A4:D5:AE:9A), Realtek PCIe GbE Family Controller (60:C7:27:03:76:11), TAP-Windows Adapter V9 (00:FF:99:7D:1D:B7), Realtek 8822CE Wireless LAN 802.11ac PCI-E NIC (B8:1E:A4:D5:AE:99), Wintun Userspace Tunnel"/>
 			<field value="Realtek High Definition Audio, AMD High Definition Audio Device, USB Audio Device"/>
 			<field value=""/>
 			<field value="Integrated Monitor"/>
 			<field value="10.10.1.67"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2215,6 +2258,7 @@
 			<field value="N/A"/>
 			<field value="N/A"/>
 			<field value="10.10.0.161"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2232,6 +2276,7 @@
 			<field value="N/A"/>
 			<field value="N/A"/>
 			<field value="10.10.1.203"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2249,6 +2294,7 @@
 			<field value=""/>
 			<field value="PnP-Monitor (Standard)"/>
 			<field value="10.10.0.77"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2266,6 +2312,7 @@
 			<field value="HL-DT-ST DVDRAM GT80N SATA CdRom Device"/>
 			<field value="Monitor Genérico PnP (645794531245)"/>
 			<field value="10.10.0.209"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2283,6 +2330,7 @@
 			<field value="TSSTcorp DVD+-RW SN-208DN"/>
 			<field value="Generic PnP Monitor (LXMAA0064223)"/>
 			<field value="10.10.0.117"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2300,6 +2348,7 @@
 			<field value=""/>
 			<field value="Monitor Genérico PnP (JM89483S1AFC)"/>
 			<field value="10.10.0.170"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2308,15 +2357,16 @@
 			<field value="DG31PR"/>
 			<field value="Intel(R) Celeron(R) CPU          450  @ 2.20GHz"/>
 			<field value="4096"/>
-			<field value="SAMSUNG HD161GJ ATA Device 110/160"/>
+			<field value="SAMSUNG HD161GJ ATA Device 109/160"/>
 			<field value="160"/>
-			<field value="110"/>
+			<field value="109"/>
 			<field value="Intel(R) G33/G31 Express Chipset Family"/>
 			<field value="Realtek PCIe GbE Family Controller (00:27:0E:19:9B:43)"/>
 			<field value="Dispositivo de High Definition Audio"/>
 			<field value=""/>
 			<field value="Monitor Genérico PnP (FX21013053410)"/>
 			<field value="10.10.0.228"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2325,15 +2375,16 @@
 			<field value="G41MT-S2P"/>
 			<field value="Pentium(R) Dual-Core  CPU      E5700  @ 3.00GHz"/>
 			<field value="4096"/>
-			<field value="ST3500413AS ATA Device 433/500"/>
+			<field value="ST3500413AS ATA Device 442/500"/>
 			<field value="500"/>
-			<field value="433"/>
+			<field value="442"/>
 			<field value="Intel(R) G41 Express Chipset (Microsoft Corporation - WDDM 1.1)"/>
 			<field value="Qualcomm Atheros AR8151 PCI-E Gigabit Ethernet Controller (NDIS 6.30) (50:E5:49:F2:42:00)"/>
 			<field value="High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor (HXHZ404772)"/>
 			<field value="10.10.0.69"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2351,6 +2402,7 @@
 			<field value=""/>
 			<field value="Monitor Genérico PnP"/>
 			<field value="10.10.1.61"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2359,15 +2411,16 @@
 			<field value="0FKTT8"/>
 			<field value="Intel(R) Core(TM) i5-2400 CPU @ 3.10GHz"/>
 			<field value="6144"/>
-			<field value="KINGSTON SA400S37240G ATA Device 163/240"/>
+			<field value="KINGSTON SA400S37240G ATA Device 162/240"/>
 			<field value="240"/>
-			<field value="163"/>
+			<field value="162"/>
 			<field value="Intel(R) HD Graphics"/>
 			<field value="Realtek PCIe GbE Family Controller (5C:F9:DD:EC:36:6D)"/>
 			<field value="High Definition Audio Device, High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor (9VFM41783F3C)"/>
 			<field value="10.10.0.81"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2385,6 +2438,7 @@
 			<field value=""/>
 			<field value="PnP-Monitor (Standard)"/>
 			<field value="10.10.0.151"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2402,6 +2456,7 @@
 			<field value=""/>
 			<field value="PnP-Monitor (Standard) (ZOKQ9XA004926), PnP-Monitor (Standard) (0KFDW79R1PVI)"/>
 			<field value="10.10.0.84"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2410,15 +2465,16 @@
 			<field value="H81"/>
 			<field value="Intel(R) Core(TM) i3-4130 CPU @ 3.40GHz"/>
 			<field value="8192"/>
-			<field value="CT240BX500SSD1 176/240"/>
+			<field value="CT240BX500SSD1 175/240"/>
 			<field value="240"/>
-			<field value="176"/>
+			<field value="175"/>
 			<field value="Intel(R) HD Graphics 4400"/>
 			<field value="Realtek PCIe GbE Family Controller (00:E0:4C:AD:06:F3)"/>
 			<field value="High Definition Audio Device, USB Audio Device, USB Audio Device, Áudio Intel(R) para telas"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor (K3589IA001647), Generic PnP Monitor (KCYG8XA033439)"/>
 			<field value="10.10.0.87"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2427,15 +2483,16 @@
 			<field value="LNVNB161216"/>
 			<field value="AMD Ryzen 3 7320U with Radeon Graphics"/>
 			<field value="8192"/>
-			<field value="SKHynix_HFS256GEJ4X112N 150/256"/>
+			<field value="SKHynix_HFS256GEJ4X112N 149/256"/>
 			<field value="256"/>
-			<field value="150"/>
+			<field value="149"/>
 			<field value="AMD Radeon(TM) 610M"/>
 			<field value="Realtek PCIe GbE Family Controller (60:C7:27:57:F9:45), Bluetooth Device (Personal Area Network) (94:97:4F:11:EC:8A), Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter (94:97:4F:11:EC:89)"/>
 			<field value="Realtek High Definition Audio, AMD High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Integrated Monitor, Generic Monitor (PHL 193V5) (FX01342054200)"/>
 			<field value="10.10.0.218"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2453,6 +2510,7 @@
 			<field value=""/>
 			<field value="Generic Monitor (22B35HM23) (230P3XA019108), Integrated Monitor"/>
 			<field value="10.10.1.30"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2470,6 +2528,7 @@
 			<field value=""/>
 			<field value="Generic PnP Monitor (ZOKQ9XA003950), Generic PnP Monitor"/>
 			<field value="10.10.1.88"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2478,15 +2537,16 @@
 			<field value="08NPPY"/>
 			<field value="Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz"/>
 			<field value="8192"/>
-			<field value="WD Green 2.5 240GB 151/240"/>
+			<field value="WD Green 2.5 240GB 150/240"/>
 			<field value="240"/>
-			<field value="151"/>
+			<field value="150"/>
 			<field value="Intel(R) HD Graphics 630"/>
 			<field value="Microsoft KM-TEST Loopback Adapter (02:00:4C:4F:4F:50), Realtek PCIe GbE Family Controller (D0:94:66:A2:A3:20)"/>
 			<field value="Áudio Intel(R) para telas, Realtek Audio"/>
 			<field value="HL-DT-ST DVD+-RW GU90N"/>
 			<field value="Generic PnP Monitor"/>
 			<field value="10.10.0.155"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2504,6 +2564,7 @@
 			<field value=""/>
 			<field value="Generic PnP Monitor (FCFPK39U5PBM)"/>
 			<field value="10.10.0.44"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2512,15 +2573,16 @@
 			<field value="0M5DCD"/>
 			<field value="Intel(R) Core(TM) i3-2120 CPU @ 3.30GHz"/>
 			<field value="8192"/>
-			<field value="MV256GB ATA Device 183/256"/>
+			<field value="MV256GB ATA Device 182/256"/>
 			<field value="256"/>
-			<field value="183"/>
+			<field value="182"/>
 			<field value="Intel(R) HD Graphics"/>
 			<field value="Realtek PCIe GbE Family Controller (78:2B:CB:C4:A6:27)"/>
 			<field value="High Definition Audio Device, High Definition Audio Device"/>
 			<field value=""/>
 			<field value="Generic Monitor (DELL E1916H) (0KFDW79R1O3I)"/>
 			<field value="10.10.1.46"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2538,6 +2600,7 @@
 			<field value="QEMU QEMU DVD-ROM ATA Device"/>
 			<field value="Generic Non-PnP Monitor"/>
 			<field value="127.0.0.1"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2555,6 +2618,7 @@
 			<field value="QEMU QEMU DVD-ROM ATA Device"/>
 			<field value="Generic Non-PnP Monitor"/>
 			<field value="10.10.0.254"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2572,6 +2636,7 @@
 			<field value="QEMU QEMU DVD-ROM ATA Device"/>
 			<field value="Generic Non-PnP Monitor"/>
 			<field value="10.10.0.242"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2589,6 +2654,7 @@
 			<field value=""/>
 			<field value="ACER S271HL, ACER S271HL"/>
 			<field value="10.10.0.232"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2606,6 +2672,7 @@
 			<field value="QEMU QEMU DVD-ROM ATA Device"/>
 			<field value="Generic Non-PnP Monitor, Generic Non-PnP Monitor, Generic Non-PnP Monitor"/>
 			<field value="10.10.0.253"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2623,6 +2690,7 @@
 			<field value="QEMU QEMU DVD-ROM ATA Device"/>
 			<field value="Generic Non-PnP Monitor, Generic Non-PnP Monitor"/>
 			<field value="10.10.0.233"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2640,6 +2708,7 @@
 			<field value="HL-DT-ST DVD+-RW GT80N"/>
 			<field value="Generic PnP Monitor"/>
 			<field value="10.10.0.66"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2657,6 +2726,7 @@
 			<field value=""/>
 			<field value="Dell C2423H(HDMI) (11HY214)"/>
 			<field value="10.10.0.196"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2674,6 +2744,7 @@
 			<field value=""/>
 			<field value="Dell C2423H(HDMI) (FWTHTF3)"/>
 			<field value="10.10.1.152"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2682,15 +2753,16 @@
 			<field value="H813A3G"/>
 			<field value="Intel(R) Core(TM) i5-4460S CPU @ 2.90GHz"/>
 			<field value="8192"/>
-			<field value="KXG60ZNV256G NVMe TOSHIBA 256GB 186/256"/>
+			<field value="KXG60ZNV256G NVMe TOSHIBA 256GB 183/256"/>
 			<field value="256"/>
-			<field value="186"/>
+			<field value="183"/>
 			<field value="Intel(R) HD Graphics 4600"/>
 			<field value="Realtek 8821CE Wireless LAN 802.11ac PCI-E NIC (54:AE:BC:63:C2:04), Bluetooth Device (Personal Area Network) (54:AE:BC:63:C2:05), Realtek PCIe GbE Family Controller (00:E0:4C:62:09:FA)"/>
 			<field value="High Definition Audio Device, USB Audio Device, Áudio Intel(R) para telas"/>
 			<field value=""/>
 			<field value="Generic PnP Monitor (230Q1XA018510)"/>
 			<field value="10.10.0.124"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2708,6 +2780,7 @@
 			<field value=""/>
 			<field value="Monitor Genérico PnP"/>
 			<field value="10.10.0.149"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2716,15 +2789,16 @@
 			<field value="LNVNB161216"/>
 			<field value="12th Gen Intel(R) Core(TM) i5-1235U"/>
 			<field value="16384"/>
-			<field value="SKHynix_HFS512GEJ4X112N 51/512"/>
+			<field value="SKHynix_HFS512GEJ4X112N 53/512"/>
 			<field value="512"/>
-			<field value="51"/>
+			<field value="53"/>
 			<field value="Intel(R) Iris(R) Xe Graphics"/>
 			<field value="Realtek PCIe GbE Family Controller (60:C7:27:22:BA:D1), Intel(R) Wireless-AC 9560 (88:F4:DA:63:C8:EC), VirtualBox Host-Only Ethernet Adapter (0A:00:27:00:00:0B), TAP-Windows Adapter V9 (00:FF:F3:E0:F4:E7), Bluetooth Device (Personal Area Network) (88:F4:DA:63:C8:F0), Wintun Userspace Tunnel, Kaspersky VPN"/>
 			<field value="Realtek High Definition Audio(SST)"/>
 			<field value=""/>
 			<field value="Integrated Monitor, Generic Monitor (24B35HM2) (27ZQ1XA005348)"/>
 			<field value="10.10.0.116"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2733,15 +2807,16 @@
 			<field value="02T8TW"/>
 			<field value="Intel(R) Core(TM) i7-4500U CPU @ 1.80GHz"/>
 			<field value="8192"/>
-			<field value="KINGSTON SV300S37A240G 83/240"/>
+			<field value="KINGSTON SV300S37A240G 82/240"/>
 			<field value="240"/>
-			<field value="83"/>
+			<field value="82"/>
 			<field value="MS Idd Device, MS Idd Device, MS Idd Device, AMD Radeon R9 M200X Series, Intel(R) HD Graphics Family"/>
-			<field value="Hyper-V Virtual Ethernet Adapter (00:15:5D:2C:04:37), Bluetooth Device (Personal Area Network) (34:23:87:75:41:1C), Dell Wireless 1705 802.11b|g|n (2.4GHZ) (34:23:87:75:41:1B), Realtek PCIe FE Family Controller (A4:1F:72:F8:98:A5), Hyper-V Virtual Ethernet Adapter (00:15:5D:C7:67:1A)"/>
+			<field value="Hyper-V Virtual Ethernet Adapter (00:15:5D:EA:76:79), Bluetooth Device (Personal Area Network) (34:23:87:75:41:1C), Dell Wireless 1705 802.11b|g|n (2.4GHZ) (34:23:87:75:41:1B), Realtek PCIe FE Family Controller (A4:1F:72:F8:98:A5), Hyper-V Virtual Ethernet Adapter (00:15:5D:36:D0:8F)"/>
 			<field value="Realtek High Definition Audio"/>
 			<field value="HL-DT-ST DVD+-RW GU90N"/>
 			<field value="Generic PnP Monitor"/>
 			<field value="10.10.0.141"/>
+			<field value="N/A"/>
 		</record>
 		<record>
 			<field value="" df_val="0"/>
@@ -2759,6 +2834,7 @@
 			<field value="hp DVDRAM GT30L"/>
 			<field value=""/>
 			<field value="10.10.0.111"/>
+			<field value="N/A"/>
 		</record>
 		<reccount>72</reccount>
 		<totreccount>72</totreccount>

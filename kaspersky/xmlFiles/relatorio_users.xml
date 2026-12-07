@@ -1,0 +1,2529 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<data>
+	<summary>
+		<heading>Report on device users</heading>
+		<subhead>Relatório de usuários dos dispositivos</subhead>
+		<description>O relatório exibe as contas de usuários que acessaram os dispositivos. Este relatório é gerado para um único grupo: &quot;Dispositivos gerenciados&quot;</description>
+		<generation_date>dezembro  4, 2026 16:22:56</generation_date>
+		<totals>
+			<record>
+				<field name="Número total de dispositivos" order="0" value="69"/>
+				<field name="Número total de usuários" order="0" value="133"/>
+				<field name="Número de usuários ativos" order="0" value="71"/>
+				<field name="Número de usuários inativos" order="0" value="62"/>
+			</record>
+			<reccount>1</reccount>
+			<totreccount>1</totreccount>
+		</totals>
+		<fields>
+			<field>
+				<name>Servidor de Administração virtual</name>
+				<order>1</order>
+				<df_name>;KLRPTH;2E6E565365727665724964</df_name>
+			</field>
+			<field>
+				<name>Grupo</name>
+				<order>2</order>
+				<df_name>;KLRPTH;477275706F</df_name>
+			</field>
+			<field>
+				<name>Nome DNS</name>
+				<order>3</order>
+				<df_name>;KLRPTH;4E6F6D6520444E53</df_name>
+			</field>
+			<field>
+				<name>Domínio DNS</name>
+				<order>4</order>
+				<df_name>;KLRPTH;446F6DC3AD6E696F20444E53</df_name>
+			</field>
+			<field>
+				<name>Dispositivo</name>
+				<order>5</order>
+				<df_name>;KLRPTH;446973706F73697469766F</df_name>
+			</field>
+			<field>
+				<name>Status atual</name>
+				<order>6</order>
+				<df_name>;KLRPTH;2E6241637475616C</df_name>
+			</field>
+			<field>
+				<name>Nome</name>
+				<order>7</order>
+				<df_name>;KLRPTH;4E6F6D65</df_name>
+			</field>
+			<field>
+				<name>E-mail</name>
+				<order>8</order>
+				<df_name>;KLRPTH;452D6D61696C</df_name>
+			</field>
+			<field>
+				<name>Departamento</name>
+				<order>9</order>
+				<df_name>;KLRPTH;446570617274616D656E746F</df_name>
+			</field>
+			<field>
+				<name>Empresa</name>
+				<order>10</order>
+				<df_name>;KLRPTH;456D7072657361</df_name>
+			</field>
+			<field>
+				<name>Gerente</name>
+				<order>11</order>
+				<df_name>;KLRPTH;476572656E7465</df_name>
+			</field>
+			<field>
+				<name>Telefone</name>
+				<order>12</order>
+				<df_name>;KLRPTH;54656C65666F6E65</df_name>
+			</field>
+			<field>
+				<name>Celular</name>
+				<order>13</order>
+				<df_name>;KLRPTH;43656C756C6172</df_name>
+			</field>
+		</fields>
+		<sumfields>
+			<field>
+				<name>Dispositivo</name>
+				<order>1</order>
+				<df_name>;KLRPTH;446973706F73697469766F</df_name>
+			</field>
+			<field>
+				<name>Usuários</name>
+				<order>-2</order>
+				<df_name>;KLRPTH;557375C3A172696F73</df_name>
+			</field>
+			<field>
+				<name>Usuários ativos</name>
+				<order>-3</order>
+				<df_name>;KLRPTH;557375C3A172696F7320617469766F73</df_name>
+			</field>
+			<field>
+				<name>Usuários inativos</name>
+				<order>-4</order>
+				<df_name>;KLRPTH;557375C3A172696F7320696E617469766F73</df_name>
+			</field>
+		</sumfields>
+	</summary>
+	<sumrecords>
+		<record>
+			<field value="ALL-EXP-001"/>
+			<field value="4"/>
+			<field value="1"/>
+			<field value="3"/>
+		</record>
+		<record>
+			<field value="ALL-PRE-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="ALL-PRO-003"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="ALL-SUP-001"/>
+			<field value="3"/>
+			<field value="1"/>
+			<field value="2"/>
+		</record>
+		<record>
+			<field value="DAIANE-PC"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-COM-003"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-CON-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-CON-002"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-CON-003"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-DEL-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-EXP-001"/>
+			<field value="3"/>
+			<field value="1"/>
+			<field value="2"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-001"/>
+			<field value="3"/>
+			<field value="1"/>
+			<field value="2"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-002"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-003"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-004"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-005"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-006"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-007"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-FIN-008"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-GRI-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-GRI-002"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-JIN-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-MON-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-MON-003"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-MON-004"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-PRO-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-PRO-002"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="DSK-PRO-004"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-PRO-005"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-PRO-006"/>
+			<field value="1"/>
+			<field value="0"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-RCP-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-RH-001"/>
+			<field value="5"/>
+			<field value="1"/>
+			<field value="4"/>
+		</record>
+		<record>
+			<field value="DSK-RH-002"/>
+			<field value="4"/>
+			<field value="1"/>
+			<field value="3"/>
+		</record>
+		<record>
+			<field value="DSK-RH-004"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-SUP-001"/>
+			<field value="3"/>
+			<field value="1"/>
+			<field value="2"/>
+		</record>
+		<record>
+			<field value="DSK-SUP-002"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="DSK-SUP-003"/>
+			<field value="3"/>
+			<field value="1"/>
+			<field value="2"/>
+		</record>
+		<record>
+			<field value="NOT-COM-002"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-COM-005"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-COM-006"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-COM-007"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-CRO-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-DEL-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-DP-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-DTC-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-EXP-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-EXP-002"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-EXP-003"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-EXP-005"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-FIN-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-FIN-003"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-FIN-004"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-GRI-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-GRI-002"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-GRI-003"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-HLP-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-HLP-002"/>
+			<field value="3"/>
+			<field value="1"/>
+			<field value="2"/>
+		</record>
+		<record>
+			<field value="NOT-JIN-002"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-MON-001"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="NOT-MON-002"/>
+			<field value="3"/>
+			<field value="1"/>
+			<field value="2"/>
+		</record>
+		<record>
+			<field value="NOT-NOV-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-RH-001"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="NOT-RH-002"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="SRVAV2"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="SRVDC"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="SRVFS02"/>
+			<field value="1"/>
+			<field value="1"/>
+			<field value="0"/>
+		</record>
+		<record>
+			<field value="SRVFSJM"/>
+			<field value="2"/>
+			<field value="1"/>
+			<field value="1"/>
+		</record>
+		<record>
+			<field value="W10TS01"/>
+			<field value="6"/>
+			<field value="3"/>
+			<field value="3"/>
+		</record>
+		<record>
+			<field value="W10TS03"/>
+			<field value="7"/>
+			<field value="2"/>
+			<field value="5"/>
+		</record>
+		<reccount>69</reccount>
+		<totreccount>69</totreccount>
+		<records_header>Resumo:</records_header>
+	</sumrecords>
+	<records>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-COM-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-COM-003\Gustavo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-DEL-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-DEL-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-DEL-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-DEL-001\guilherme.garcia"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-COM-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-COM-002\katia.mora"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-COM-007"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-COM-007\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-COM-007"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-COM-007\guilherme.mazzo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-DEL-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-DEL-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Comunicação"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-DEL-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Robinson Schiavon"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Contabilidade"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-CON-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-CON-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Contabilidade"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-CON-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-CON-001\micael.lima"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Contabilidade"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-CON-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-CON-002\cassia.alves"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Contabilidade"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-CON-003"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="dsk-con-003\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Contabilidade"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-CON-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Amanda Magalhaes"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-EXP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="ALL-EXP-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-EXP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Cinthia Lagranha Lanaro"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-EXP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Kelly Cordeiro"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-EXP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="ALL-EXP-001\kelly.cordeiro"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-EXP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-EXP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-EXP-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-EXP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Adriana A. Bragagnolo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-EXP-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-EXP-002\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-EXP-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-EXP-002\jose.machado"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-EXP-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-EXP-003\leone.lima"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-EXP-005"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-EXP-005\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Expansão"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-EXP-005"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-EXP-005\eliseu.nicolini"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-FIN-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-FIN-001\shirlei.leal"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-FIN-002\Administrativo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-003"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-FIN-003\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Amanda Rossi"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-004"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-FIN-004\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-FIN-004"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Heloisa Silva"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="WORKGROUP"/>
+			<field value="DSK-FIN-005"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-FIN-005\Jessica"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="WORKGROUP"/>
+			<field value="DSK-FIN-006"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-FIN-006\Rodrigo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="WORKGROUP"/>
+			<field value="DSK-FIN-007"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-FIN-007\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="WORKGROUP"/>
+			<field value="DSK-FIN-007"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-FIN-007\Joyce"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="halipar.local"/>
+			<field value="WORKGROUP"/>
+			<field value="DSK-FIN-008"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-FIN-008\davi.almeida"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Financeiro"/>
+			<field value="jalves.local"/>
+			<field value="JALVES"/>
+			<field value="DAIANE-PC"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DAIANE-PC\Daiane"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-CRO-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-CRO-001\rdagostino"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-EXP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-EXP-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-EXP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Jorge Mariano"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-FIN-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-FIN-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-FIN-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-FIN-001\camila.viana"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-FIN-003"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-FIN-003\erica.zambelli"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-FIN-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-FIN-003\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-FIN-004"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-FIN-004\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-FIN-004"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-FIN-004\erica.zambelli"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-GRI-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-GRI-001\malbuquerque"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-HLP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="José Julião"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-HLP-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-HLP-002\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-HLP-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-HLP-002\fernanda.hashitani"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-HLP-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-HLP-002\debora.santos"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-MON-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-MON-001\robinson.manarini"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-NOV-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-NOV-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Gerencia/Operações"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-NOV-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Pamela Mantovani"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-GRI-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-GRI-002\criacaogriletto"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-MON-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-MON-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-MON-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-MON-001\julia.caetano"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-MON-004"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-MON-004\Aldo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-GRI-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-GRI-002\cinthia.lanaro"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-GRI-003"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-GRI-003\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-GRI-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-GRI-003\claudia.shirano"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-JIN-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-JIN-002\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-JIN-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-JIN-002\viviane.fernandes"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-MON-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Larissa Rodrigues Bottairi"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-MON-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-MON-002\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Marketing"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-MON-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-MON-002\larissa.bottairi"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Presidencia"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-PRE-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Ricardo José Alves"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Produção"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-PRO-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="ALL-PRO-003\lcardozo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Produção"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-PRO-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-PRO-001\Producao"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Produção"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-PRO-004"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-PRO-004\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Produção"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-PRO-004"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-PRO-004\Produção"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Produção"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-PRO-006"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-PRO-006\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Produção"/>
+			<field value="halipar.local"/>
+			<field value="WORKGROUP"/>
+			<field value="DSK-PRO-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-PRO-002\Halipar"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Recepção"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RCP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-RCP-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Recepção"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RCP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Atendimento"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-RH-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Luiz Gonçalves"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Vitoria Tiozzo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-RH-001\gabriella.silva"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-RH-002\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-RH-002\fabiana.oliveira"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-RH-002\monica.martins"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-RH-002\rafaela.nunes"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-004"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-RH-004\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-RH-004"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-RH-004\danilo.souza"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-DP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-DP-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-DP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-DP-001\adevaldo.melo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-RH-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-RH-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-RH-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-RH-001\juliana.lomar"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-RH-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="NOT-RH-002\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="RH"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-RH-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-RH-002\vitoria.tiozzo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SAF"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-GRI-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-GRI-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SAF"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-GRI-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-GRI-001\daiane.costa"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SAF"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-JIN-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Sac Halipar"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SAF"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-MON-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-MON-003\dayse.santana"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="SRVAV2"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="SRVDC"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Jonatas Matsunaga"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="SRVDC"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="SRVFS02"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="SRVFSJM"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="SRVFSJM\jmatsunaga"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="SRVFSJM"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Jonatas Matsunaga"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS01"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Gustavo Gomes"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS01"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Logistica"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS01"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Supervisão CS"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS01"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS01"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Produção GM"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS01"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Qualidade SIF"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS03"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Leonardo Cardozo"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS03"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Marcelo Henrique Matuczak"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS03"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Operacional CS"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS03"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Produção Molhos"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS03"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Produtos"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS03"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS03"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Qualidade"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-SUP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="ALL-SUP-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-SUP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Felipe Fonseca"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="ALL-SUP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="ALL-SUP-001\douglas.alves"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-SUP-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-001"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Luiz Gonçalves"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-SUP-001\lgoncalves"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-002"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-SUP-002\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-002"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-SUP-002\lidiane.brito"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-003"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-SUP-003\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-003"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="Felipe Fonseca"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="Supply"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-SUP-003"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-SUP-003\felipe.fonseca"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="TEMP"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-PRO-005"/>
+			<field value="Inativo" df_val="0"/>
+			<field value="DSK-PRO-005\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="TEMP"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="DSK-PRO-005"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="DSK-PRO-005\Expedicao"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="TI"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-COM-005"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-COM-005\mpereira"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="TI"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="NOT-COM-006"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-COM-006\apolo.bastos"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="TI"/>
+			<field value="halipar.local"/>
+			<field value="WORKGROUP"/>
+			<field value="NOT-DTC-001"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="NOT-DTC-001\Administrador"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<reccount>133</reccount>
+		<totreccount>133</totreccount>
+		<records_header>133 de 133</records_header>
+		<records_header_capt>Detalhes</records_header_capt>
+		<records_header_num>133 de 133</records_header_num>
+	</records>
+</data>
