@@ -1,23 +1,25 @@
-.sys-container {
+.list-view-container {
     width: 100%;
     min-height: 90vh;
     display: flex;
     flex-direction: column;
     background-color: #f1f1f1;
+    color: #414040;
     align-items: center;
     gap: 15px;
 
 }
 
-.sys-title {
+.list-view-title {
     height: 10vh;
     width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #eeeeee;
 }
 
-.machines {
+.list-container {
     width: 100%;
     max-height: 90vh;
     padding-top: 30px;
@@ -30,7 +32,7 @@
 
 }
 
-.pcs-table {
+.list-table {
     width: 823;
     border-collapse: separate;
     box-shadow: 0 0 10px 3px #0000003b;
