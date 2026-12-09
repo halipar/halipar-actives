@@ -19,7 +19,6 @@
 
                 <div class="selectors-container">
                     <label for="type_active_id">Escolha o Ativo</label>
-
                     <select class="type_active  form-select form-select-lg mb-3" aria-label="Large select example"
                         name="type_active_id" id="type_active_id">
                         <option value="" class="teste">Selecione...</option>

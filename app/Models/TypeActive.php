@@ -9,7 +9,7 @@ class TypeActive extends Model
 {
     protected $table = 'type_actives';
     protected $fillable = [
-        'type',
+        'name',
         'category_id'
     ];
 

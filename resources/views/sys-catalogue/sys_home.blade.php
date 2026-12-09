@@ -1,26 +1,41 @@
 @extends('./actives/master')
 @section('content')
-    <div class="sys-container">
-        <div class="sys-title">
+    <div class="list-view-container">
+        <div class="list-view-title">
             <h2 class="title">SysCatalogue</h2>
         </div>
+        {{-- FILTER --}}
+
         <form action="{{ route('sys.index') }}" method="GET" class="form-search">
+
+            {{-- GROUP --}}
             <label for="search" class="search">Selecione o grupo:</label>
             <select name="group" class="group-select">
-                <option selected >Grupos:</option>
+                <option selected>Grupos:</option>
                 @foreach ($pcs->unique('group_id') as $group)
-                    <option value="{{$group->group_id}}">{{$group->group}}</option>
+                    <option value="{{ $group->group_id }}">{{ $group->group }}</option>
                 @endforeach
-               
             </select>
-            <label for="pc_ip" class="search">Insira o IP:</label>
-            <input type="text" name="pc_ip" id="pc_ip" placeholder="Insira o IP aqui...">
+
+            {{-- USER NAME --}}
+            <select name="group" class="group-select">
+                <option selected>Grupos:</option>
+                @foreach ($pcs->unique('user') as $group)
+                    <option value="{{ $group->group_id }}">{{ $group->group }}</option>
+                @endforeach
+            </select>
+
+
             <button type="submit" class="btn btn-success btn-search">Procurar</button>
         </form>
-        <div class="machines">
+
+        {{-- END FILTER --}}
+
+        {{-- TABLE --}}
+        <div class="list-container">
 
             <div class="list">
-                <table class="table pcs-table table-striped table-light">
+                <table class="table list-table table-striped table-light">
                     <thead>
                         <tr>
                             <th scope="col">Usuário:</th>
@@ -63,18 +78,12 @@
                 </table>
                 <!-- Button trigger modal -->
 
-
-
-
-
-
-
-
             </div>
         </div>
 
+        {{-- END TABLE --}}
 
-        <!-------------------------- Modal -->
+        {{-- MODAL --}}
 
         <div class="modal fade sys-modal" id="exampleModal" tabindex="-1" role="dialog"
             aria-labelledby="exampleModalLabel" aria-hidden="true">
@@ -164,4 +173,5 @@
                 </div>
             </div>
         </div>
-    @endsection
+    </div>
+@endsection

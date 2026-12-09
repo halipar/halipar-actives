@@ -4,13 +4,13 @@
 		<heading>Report on device users</heading>
 		<subhead>Relatório de usuários dos dispositivos</subhead>
 		<description>O relatório exibe as contas de usuários que acessaram os dispositivos. Este relatório é gerado para um único grupo: &quot;Dispositivos gerenciados&quot;</description>
-		<generation_date>dezembro  4, 2026 16:22:56</generation_date>
+		<generation_date>dezembro  8, 2026 15:17:27</generation_date>
 		<totals>
 			<record>
 				<field name="Número total de dispositivos" order="0" value="69"/>
 				<field name="Número total de usuários" order="0" value="133"/>
-				<field name="Número de usuários ativos" order="0" value="71"/>
-				<field name="Número de usuários inativos" order="0" value="62"/>
+				<field name="Número de usuários ativos" order="0" value="72"/>
+				<field name="Número de usuários inativos" order="0" value="61"/>
 			</record>
 			<reccount>1</reccount>
 			<totreccount>1</totreccount>
@@ -511,8 +511,8 @@
 		<record>
 			<field value="W10TS01"/>
 			<field value="6"/>
-			<field value="3"/>
-			<field value="3"/>
+			<field value="4"/>
+			<field value="2"/>
 		</record>
 		<record>
 			<field value="W10TS03"/>
@@ -2121,21 +2121,6 @@
 			<field value="halipar.local"/>
 			<field value="HALIPAR"/>
 			<field value="W10TS01"/>
-			<field value="Inativo" df_val="0"/>
-			<field value="Supervisão CS"/>
-			<field value=""/>
-			<field value=""/>
-			<field value=""/>
-			<field value="N/A" df_val=""/>
-			<field value=""/>
-			<field value=""/>
-		</record>
-		<record>
-			<field value="" df_val="0"/>
-			<field value="SERVIDORES"/>
-			<field value="halipar.local"/>
-			<field value="HALIPAR"/>
-			<field value="W10TS01"/>
 			<field value="Ativo" df_val="1"/>
 			<field value="Administrador"/>
 			<field value=""/>
@@ -2168,6 +2153,21 @@
 			<field value="W10TS01"/>
 			<field value="Ativo" df_val="1"/>
 			<field value="Qualidade SIF"/>
+			<field value=""/>
+			<field value=""/>
+			<field value=""/>
+			<field value="N/A" df_val=""/>
+			<field value=""/>
+			<field value=""/>
+		</record>
+		<record>
+			<field value="" df_val="0"/>
+			<field value="SERVIDORES"/>
+			<field value="halipar.local"/>
+			<field value="HALIPAR"/>
+			<field value="W10TS01"/>
+			<field value="Ativo" df_val="1"/>
+			<field value="Supervisão CS"/>
 			<field value=""/>
 			<field value=""/>
 			<field value=""/>
