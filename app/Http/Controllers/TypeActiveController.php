@@ -24,9 +24,10 @@ class TypeActiveController extends Controller
     }
 
     public function index()
-    {
-        $tas = $this->typeActive->all();
-        return view('actives/adm/TypeActive/type_active_list', ['tas' => $tas]);
+    {   
+        $tasSelect = $this->typeActive->all();
+        $tas = $this->typeActive->paginate(10);
+        return view('actives/adm/TypeActive/type_active_list', ['tas' => $tas, 'tasSelect' => $tasSelect]);
     }
 
     /**

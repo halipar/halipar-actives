@@ -65,14 +65,7 @@ body {
     align-self: start;
 }
 
-th,
-td {
-    padding: 12px 16px;
-    text-align: left;
-    /* Alinha à esquerda (melhora muito a leitura em relação ao centralizado) */
-    white-space: nowrap;
-    /* Impede que o texto quebre de linha (opcional, se couber na tela) */
-}
+
 
 
 .swal2-icon.swal2-warning .swal2-icon-content {

@@ -16,10 +16,13 @@
     <div class="master-container">
         
         <div class="nav-bar">
-           
-            <a class="nav-link" href="{{ route('actives.create') }}">Cadastrar</a>
-            <a class="nav-link" href="{{ route('actives.index') }}">Listagem</a>
+
+
             <a class="nav-link" href="{{ route('sys.index') }}">SysCatalogue</a>
+            <a class="nav-link" href="{{ route('type_active.index') }}">Tipos de Ativo</a>
+            <a class="nav-link" href="{{ route('actives.create') }}">Registro de novos Ativos</a>
+            <a class="nav-link" href="{{ route('actives.index') }}">Listagem de ativos registrados</a>
+            
 
 
         </div>
