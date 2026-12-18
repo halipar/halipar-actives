@@ -18,6 +18,11 @@ class PcController extends Controller
 
     public function index(Request $request)
     {
+
+        $title = "Inventário de Máquinas ";
+        $subTitle = 'Invenário de máquinas da Halipar';
+        $heroTitle = "Inventário de Máquinas";
+
         $query = Pc::query();
 
         if($request->filled('pc_ip')){
@@ -29,9 +34,9 @@ class PcController extends Controller
             $query->where('group_id', $request->group);
         }
 
-        $pcs = $query->get();
+        $pcs = $query->paginate(5)->withQueryString();
 
-        return view('sys-catalogue/sys_home', compact('pcs'));
+        return view('sys-catalogue/sys_home', compact('pcs', 'title', 'subTitle', 'heroTitle'));
     }
 
     /**

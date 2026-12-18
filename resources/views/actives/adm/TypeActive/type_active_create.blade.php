@@ -7,7 +7,7 @@
 
         <div class="create-form-container">
 
-            <button type="button" class="btn btn-info"><a href="{{ route('type_active.index') }}">Voltar</a></button>
+            <a href="{{ route('type_active.index') }}"><button type="button" class="btn btn-info">Voltar</button></a>
 
             <form class="create-form create-ta-form" id="create-type-active-form" action="{{ route('type_active.store') }}"
                 method="POST">

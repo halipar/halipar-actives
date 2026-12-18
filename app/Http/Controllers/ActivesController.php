@@ -28,9 +28,17 @@ class ActivesController extends Controller
      * Display a listing of the resource.
      */
     public function index()
-    {
+    {   
+        $title = "Ativos";
+        $subTitle = 'Listagem de ativos registrados';
+        $heroTitle = "Ativos";
         $actives = $this->active->all();
-        return view('actives/actives_list', ['actives' => $actives]);
+        return view('actives/actives_list', [
+            'actives' => $actives, 
+            'title' => $title, 
+            'subTitle' => $subTitle,
+            'heroTitle' => $heroTitle
+            ]);
     }
 
     /**

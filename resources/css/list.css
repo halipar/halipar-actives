@@ -7,7 +7,7 @@
     width: 100%;
     overflow-y: auto;
     flex-wrap: wrap;
-    
+
     display: flex;
     justify-content: center;
 
@@ -25,8 +25,8 @@
 
 .filter-form {
     width: 60%;
-    height: 20vh;
-
+    height: auto;
+    padding: 10px;
     background-color: #F8F9FA;
     border-radius: 20px;
     box-shadow: 0 0 15px 3px #0000003b;
@@ -120,6 +120,40 @@
     border-radius: 10px;
     overflow: hidden;
     border: 1px solid #ccc;
+}
+
+.filter-label-list{
+    color: #414040;
+    font-weight: bold;
+}
+
+.btn-list {
+    color: #414040;
+    font-weight: bold;
+    box-shadow: inset 0 0 5px 2px #0000003b;
+
+    
+}
+
+.btn-list:hover{
+    background-color: #0000001f;
+    color: #414040;
+}
+
+.input-filter-list {
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: inset 0 0 5px 2px #0000003b;
+    padding: 10px;
+    
+    background-color: #f1f1f1;
+    color: #414040;
+    transition: 0.5s;
+    border: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 /* PAGINATION */

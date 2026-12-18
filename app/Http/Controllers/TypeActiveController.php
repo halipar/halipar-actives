@@ -7,6 +7,7 @@ use App\Models\TypeActive;
 use Exception;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
+use Nette\Utils\Type;
 
 class TypeActiveController extends Controller
 {
@@ -23,11 +24,44 @@ class TypeActiveController extends Controller
         $this->category = new Category();
     }
 
-    public function index()
-    {   
-        $tasSelect = $this->typeActive->all();
-        $tas = $this->typeActive->paginate(10);
-        return view('actives/adm/TypeActive/type_active_list', ['tas' => $tas, 'tasSelect' => $tasSelect]);
+    public function index(Request $request)
+    {
+        $title = "Tipos de Ativo";
+        $subTitle = 'Listagem de tipos de ativo';
+        $heroTitle = "Tipos de ativo";
+
+        $query = TypeActive::query();
+
+        if ($request->filled('type-active-name')) {
+            $typeName = $request->input('type-active-name');
+
+            $query->whereRaw(
+                "REPLACE(name, ' ', '') LIKE ?",
+                ['%' . str_replace(' ', '', $typeName) . '%']
+            );
+        }
+
+        if ($request->filled('type-active-category')) {
+            $typeID = $request->input('type-active-category');
+
+            $query->where('category_id', $typeID);
+        }
+
+        $tasSelect = $this->category->all();
+
+        $tas = $query->paginate(10)->withQueryString();
+
+        if ($request->ajax()) {
+            return view(
+                'actives.adm.TypeActive._partials._partials_table_list',
+                compact('tas')
+            );
+        }
+
+        return view(
+            'actives.adm.TypeActive.type_active_list',
+            compact('tas', 'tasSelect', 'title', 'subTitle', 'heroTitle')
+        );
     }
 
     /**
@@ -51,9 +85,9 @@ class TypeActiveController extends Controller
 
             if ($this->typeActive->where('name', $request->input('type-active-name'))->exists()) {
                 return response()->json([
-                    'status'=> 'Error',
+                    'status' => 'Error',
                     'message' => 'Esse tipo de ativo já existe!'
-                
+
                 ], 422);
             }
 

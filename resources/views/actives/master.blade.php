@@ -8,7 +8,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 
-    <title>Castro de Ativos</title>
+    <title>{{$heroTitle}}</title>
 </head>
 
 <body>
@@ -20,14 +20,19 @@
 
             <a class="nav-link" href="{{ route('sys.index') }}">SysCatalogue</a>
             <a class="nav-link" href="{{ route('type_active.index') }}">Tipos de Ativo</a>
-            <a class="nav-link" href="{{ route('actives.create') }}">Registro de novos Ativos</a>
-            <a class="nav-link" href="{{ route('actives.index') }}">Listagem de ativos registrados</a>
+            <a class="nav-link" href="{{ route('actives.index') }}">Ativos</a>
             
 
 
         </div>
         <div class="content-container">
-            @yield('content')
+            <div class="title-container"><h1>{{$title}}</h1>
+            <h4>{{$subTitle}}</h4>
+            </div>
+            <div class="content">
+                @yield('content')
+            </div>
+            
         </div>
 
     </div>

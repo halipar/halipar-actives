@@ -1,33 +1,41 @@
 @extends('./actives/master')
 @section('content')
     <div class="list-view-container">
-        <div class="list-view-title">
-            <h2 class="title">SysCatalogue</h2>
+        {{-- FILTER --}} a
+
+        <div class="list-filter">
+            <form class="filter-form list-filter-form" action="{{ route('type_active.index') }}">
+
+                <div class="form-group-container">
+                    <div class="form-group">
+                        <label for="type-active-name" class="filter-label-list">Tipo</label>
+                        <input type="text" class="input-filter-list" name="type-active-name" placeholder="Digite aqui...">
+                    </div>
+                    <div class="form-group">
+                        <label for="exampleFormControlSelect1" class="filter-label-list">Categoria</label>
+                        <select class="form-control select-filter" id="exampleFormControlSelect1"
+                            name="type-active-category">
+                            <option value="" selected>Selecione a categoria</option>
+                            @foreach ($pcs->unique('name') as $pc)
+                                <option value="{{ $pc->name }}">{{ $pc->name }}</option>
+                            @endforeach
+                        </select>
+                    </div>
+                </div>
+                <div class="form-btn-container">
+                    <button type="submit" class="btn  btn-list">Filtrar</button>
+                    <a href="{{ route('type_active.index') }}"><button class="btn btn-list">Limpar Filtros</button></a>
+                    <a href="{{ route('type_active.create') }}"><button type="button"
+                            class="btn btn-list">Criar</button></a>
+                </div>
+
+
+
+            </form>
+
+
+
         </div>
-        {{-- FILTER --}}
-
-        <form action="{{ route('sys.index') }}" method="GET" class="form-search">
-
-            {{-- GROUP --}}
-            <label for="search" class="search">Selecione o grupo:</label>
-            <select name="group" class="group-select">
-                <option selected>Grupos:</option>
-                @foreach ($pcs->unique('group_id') as $group)
-                    <option value="{{ $group->group_id }}">{{ $group->group }}</option>
-                @endforeach
-            </select>
-
-            {{-- USER NAME --}}
-            <select name="group" class="group-select">
-                <option selected>Grupos:</option>
-                @foreach ($pcs->unique('user') as $group)
-                    <option value="{{ $group->group_id }}">{{ $group->group }}</option>
-                @endforeach
-            </select>
-
-
-            <button type="submit" class="btn btn-success btn-search">Procurar</button>
-        </form>
 
         {{-- END FILTER --}}
 
@@ -35,49 +43,7 @@
         <div class="list-container">
 
             <div class="list">
-                <table class="table list-table table-striped table-light">
-                    <thead>
-                        <tr>
-                            <th scope="col">Usuário:</th>
-                            <th scope="col">Grupo</th>
-                            <th scope="col">Memória total</th>
-                            <th scope="col">Memória disponível</th>
-                            <th scope="col"></th>
-
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @foreach ($pcs as $pc)
-                            <tr>
-                                <th scope="row">{{ $pc->user?->name }}</th>
-                                <td>{{ $pc->group }}</td>
-                                <td>{{ $pc->total_gb }}GB</td>
-                                <td>{{ $pc->available_gb }}</td>
-
-                                <td><button type="button" class="btn btn-primary" data-bs-toggle="modal"
-                                        data-bs-target=".sys-modal" data-admin-server="{{ $pc->admin_server }}"
-                                        data-group="{{ $pc->group }}" data-device-name="{{ $pc->device_name }}"
-                                        data-inventory-status="{{ $pc->inventory_status }}"
-                                        data-motherboard="{{ $pc->motherboard }}" data-cpu="{{ $pc->cpu }}"
-                                        data-memory-mb="{{ $pc->memory_mb }}"
-                                        data-storage-details="{{ $pc->storage_details }}"
-                                        data-total-gb="{{ $pc->total_gb }}" data-available-gb="{{ $pc->available_gb }}"
-                                        data-video-adapter="{{ $pc->video_adapter }}"
-                                        data-network-controller="{{ $pc->network_controller }}"
-                                        data-sound-card="{{ $pc->sound_card }}"
-                                        data-optical-drive="{{ $pc->optical_drive }}" data-monitor="{{ $pc->monitor }}"
-                                        data-ip-address="{{ $pc->ip_address }}"
-                                        data-ipv6-address="{{ $pc->ipv6_address }}">
-                                        Mostrar mais
-                                    </button></td>
-
-
-                            </tr>
-                        @endforeach
-                    </tbody>
-                </table>
-                <!-- Button trigger modal -->
-
+                @include('sys-catalogue._partials._partials_sys_table')
             </div>
         </div>
 
@@ -166,6 +132,8 @@
                             </tbody>
                         </table>
                     </div>
+
+
                     <div class="modal-footer">
 
 
