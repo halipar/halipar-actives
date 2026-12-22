@@ -11,7 +11,22 @@
         <div class="list-container">
 
             <div class="list-filter">
+                <div class="btns-container">
+                    <h3 class="filter-title">
+                        Criação
+                    </h3>
+                    <div class="btns">
+                        <a href="{{{ route('actives.create') }}}"><button class="btn btn-list">Criar Ativo</button></a>
+                        <a href="{{ route('type_active.create') }}"><button class="btn btn-list">Criar tipo de ativo</button></a>
+                        <a href="{{ route('categories.create') }}"><button class="btn btn-list">Criar categoria</button></a>
+                        
+                    </div>
+
+                </div>
                 <form class="filter-form list-filter-form" action="{{ route('type_active.index') }}">
+                    <h3 class="filter-title">
+                        Filtragem
+                    </h3>
 
                     <div class="form-group-container">
                         <div class="form-group">
@@ -33,8 +48,6 @@
                     <div class="form-btn-container">
                         <button type="submit" class="btn  btn-list">Filtrar</button>
                         <a href="{{ route('type_active.index') }}"><button class="btn btn-list">Limpar Filtros</button></a>
-                        <a href="{{ route('type_active.create') }}"><button type="button"
-                                class="btn btn-list">Criar</button></a>
                     </div>
 
 

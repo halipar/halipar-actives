@@ -1,13 +1,11 @@
 @extends('./actives/master')
 @section('content')
     <div class="list-view-container">
-        <div class="list-view-title">
-            <h2 class="title">Cadastro de tipos de ativo</h2>
-        </div>
 
         <div class="create-form-container">
+            
 
-            <a href="{{ route('type_active.index') }}"><button type="button" class="btn btn-info">Voltar</button></a>
+            
 
             <form class="create-form create-ta-form" id="create-type-active-form" action="{{ route('type_active.store') }}"
                 method="POST">
@@ -30,9 +28,10 @@
                 </div>
 
                 <button type="submit" class="btn btn-success">Criar</button>
+                <a href="{{ route('type_active.index') }}"><button type="button" class="btn btn-info">Voltar</button></a>
             </form>
 
-            </create-form>
+            
         </div>
     </div>
 @endsection

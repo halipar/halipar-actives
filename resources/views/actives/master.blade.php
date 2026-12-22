@@ -19,15 +19,17 @@
 
 
             <a class="nav-link" href="{{ route('sys.index') }}">SysCatalogue</a>
-            <a class="nav-link" href="{{ route('type_active.index') }}">Tipos de Ativo</a>
             <a class="nav-link" href="{{ route('actives.index') }}">Ativos</a>
             
 
 
         </div>
         <div class="content-container">
-            <div class="title-container"><h1>{{$title}}</h1>
-            <h4>{{$subTitle}}</h4>
+            <div class="title-container">
+                <h4>{{$title}}
+                <h4>{{$subTitle}}</h4>
+            </h1>
+            
             </div>
             <div class="content">
                 @yield('content')

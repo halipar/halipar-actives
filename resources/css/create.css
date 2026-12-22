@@ -1,9 +1,151 @@
-.create-label{
-    color: #414040;
+.create-form-container{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.create-select{
-    option{
-        color: #414040;
-    }
+/* ==============================
+   CREATE FORM - CARD
+============================== */
+
+.create-form {
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+
+    background-color: #19212C;
+    border: 1px solid #303D4B;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 12px #00000030;
+}
+
+/* ==============================
+   FORM GROUP
+============================== */
+
+.create-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+}
+
+/* ==============================
+   LABELS
+============================== */
+
+.create-label {
+    color: #E2E6EC;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==============================
+   INPUTS AND SELECTS
+============================== */
+
+.create-form .form-control {
+    width: 100%;
+    height: 42px;
+
+    padding: 8px 12px;
+
+    background-color: #0B1016;
+    color: #E2E6EC;
+
+    border: 1px solid #303D4B;
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    transition: border-color 0.2s;
+}
+
+/* Placeholder */
+
+.create-form .form-control::placeholder {
+    color: #929DAC;
+}
+
+/* Focus */
+
+.create-form .form-control:focus {
+    background-color: #0B1016;
+    color: #E2E6EC;
+
+    border-color: #00A6BC;
+    box-shadow: 0 0 0 3px #00A6BC25;
+
+    outline: none;
+}
+
+/* Select options */
+
+.create-form .create-select option {
+    background-color: #19212C;
+    color: #E2E6EC;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.create-form .btn {
+    height: 40px;
+    padding: 8px 20px;
+
+    border: none;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Create */
+
+.create-form .btn-success {
+    background-color: #00A6BC;
+    color: #0B1016;
+}
+
+.create-form .btn-success:hover {
+    background-color: #16B8D1;
+}
+
+/* Back */
+
+.create-form .btn-info {
+    background-color: #303D4B;
+    color: #E2E6EC;
+}
+
+.create-form .btn-info:hover {
+    background-color: #1D3B46;
+}
+
+/* ==============================
+   BUTTON CONTAINER
+============================== */
+
+.create-form > a {
+    text-decoration: none;
+}
+
+.create-form > button,
+.create-form > a {
+    width: 100%;
+}
+
+.create-form > a .btn {
+    width: 100%;
 }

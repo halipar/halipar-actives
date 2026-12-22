@@ -1,53 +1,66 @@
 @extends('./actives/master')
 @section('content')
     <div class="list-view-container">
-        {{-- FILTER --}} a
-
-        <div class="list-filter">
-            <form class="filter-form list-filter-form" action="{{ route('type_active.index') }}">
-
-                <div class="form-group-container">
-                    <div class="form-group">
-                        <label for="type-active-name" class="filter-label-list">Tipo</label>
-                        <input type="text" class="input-filter-list" name="type-active-name" placeholder="Digite aqui...">
-                    </div>
-                    <div class="form-group">
-                        <label for="exampleFormControlSelect1" class="filter-label-list">Categoria</label>
-                        <select class="form-control select-filter" id="exampleFormControlSelect1"
-                            name="type-active-category">
-                            <option value="" selected>Selecione a categoria</option>
-                            @foreach ($pcs->unique('name') as $pc)
-                                <option value="{{ $pc->name }}">{{ $pc->name }}</option>
-                            @endforeach
-                        </select>
-                    </div>
-                </div>
-                <div class="form-btn-container">
-                    <button type="submit" class="btn  btn-list">Filtrar</button>
-                    <a href="{{ route('type_active.index') }}"><button class="btn btn-list">Limpar Filtros</button></a>
-                    <a href="{{ route('type_active.create') }}"><button type="button"
-                            class="btn btn-list">Criar</button></a>
-                </div>
-
-
-
-            </form>
-
-
-
-        </div>
-
-        {{-- END FILTER --}}
-
-        {{-- TABLE --}}
         <div class="list-container">
+            {{-- FILTER --}}
+            <div class="list-filter">
+                <div class="btns-container">
+                    <h3 class="filter-title">
+                        Criação
+                    </h3>
+                    <div class="btns">
+                        <button class="btn btn-list">Atualizar Iventário</button>
+
+                    </div>
+
+                </div>
+                <form class="filter-form list-filter-form" action="{{ route('type_active.index') }}">
+                    <h3 class="filter-title">
+                        Filtragem
+                    </h3>
+
+                    <div class="form-group-container">
+                        <div class="form-group">
+                            <label for="type-active-name" class="filter-label-list">Nome de usúario</label>
+                            <input type="text" class="input-filter-list" name="type-active-name"
+                                placeholder="Digite aqui...">
+                        </div>
+                        <div class="form-group">
+                            <label for="exampleFormControlSelect1" class="filter-label-list">Grupo</label>
+                            <select class="form-control select-filter" id="exampleFormControlSelect1"
+                                name="type-active-category">
+                                <option value="" selected>Selecione o grupo</option>
+                                @foreach ($pcSelect->unique('group') as $pc)
+                                    @if ($pc->group)
+                                        <option value="{{ $pc->group_id }}">
+                                            {{ $pc->group }}
+                                        </option>
+                                    @endif
+                                @endforeach
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-btn-container">
+                        <button type="submit" class="btn  btn-list">Filtrar</button>
+                        <a href="{{ route('type_active.index') }}"><button class="btn btn-list">Limpar Filtros</button></a>
+                    </div>
+
+
+
+                </form>
+
+
+
+            </div>
+            {{-- END FILTER --}}
 
             <div class="list">
                 @include('sys-catalogue._partials._partials_sys_table')
             </div>
-        </div>
 
-        {{-- END TABLE --}}
+
+
+        </div>
 
         {{-- MODAL --}}
 
@@ -141,5 +154,7 @@
                 </div>
             </div>
         </div>
+
+        {{-- END MODAL --}}
     </div>
 @endsection
